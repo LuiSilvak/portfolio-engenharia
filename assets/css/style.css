@@ -171,6 +171,9 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .area-cabeca p { color: var(--tinta-2); font-size: 1.05rem; max-width: 46rem; margin: .7rem 0 1rem; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; }
 .chips li { font: 500 .78rem var(--mono); border: 1px solid var(--tinta); border-radius: 999px; padding: .2rem .7rem; background: var(--papel); }
+.area-cabeca p.ramos { margin: .9rem 0 0; font-size: .9rem; color: var(--tinta); }
+.ramos span { font: 600 .68rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--destaque); margin-right: .5rem; }
+.ramos .ramos-sep { color: var(--tinta-2); margin: 0 .5rem; }
 
 .experiencia {
     margin: 2rem 0 0 calc(3.2rem * 1.2 + 2rem);
