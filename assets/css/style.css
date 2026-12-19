@@ -195,6 +195,70 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .projeto h3 { font-size: 1.05rem; }
 .projeto p { margin: 0; color: var(--tinta-2); font-size: .93rem; }
 .projeto-links { display: flex; gap: 1rem; margin-top: auto; font: 500 .85rem var(--mono); }
+.projeto h3 a { color: var(--tinta); text-decoration: none; }
+.projeto h3 a:hover { color: var(--destaque); }
+
+/* Situação do projeto */
+.status {
+    align-self: flex-start; font: 600 .7rem var(--mono); letter-spacing: .1em; text-transform: uppercase;
+    padding: .2rem .55rem; border-radius: 999px; border: 1.5px solid currentColor;
+}
+.status-andamento { color: var(--destaque); }
+.status-concluido { color: #1f7a4d; }
+
+/* Barra de fases 0 a 5 */
+.barra-fases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.barra-fases li {
+    display: flex; align-items: center; justify-content: center; height: 26px;
+    font: 600 .75rem var(--mono); border: 1.5px solid var(--tinta); border-radius: 3px;
+}
+.barra-fases .bf-feita { background: var(--tinta); color: var(--papel); }
+.barra-fases .bf-atual { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.barra-fases .bf-pendente { border-style: dashed; border-color: var(--linha); color: var(--tinta-2); }
+.barra-fases.com-nomes li { height: auto; padding: 0; }
+.barra-fases.com-nomes a {
+    display: flex; flex-direction: column; gap: .2rem; width: 100%; padding: .6rem .5rem;
+    color: inherit; text-decoration: none; text-align: center;
+}
+.barra-fases.com-nomes .bf-num { font-size: .95rem; }
+.barra-fases.com-nomes .bf-nome { font: 500 .72rem/1.25 var(--sans); }
+.barra-fases.com-nomes a:hover { text-decoration: underline; }
+
+/* ---------- Página de projeto ---------- */
+.proj-topo { padding: 3rem 0 2.5rem; border-bottom: 1.5px solid var(--tinta); }
+.voltar { font: 500 .85rem var(--mono); text-decoration: none; display: inline-flex; gap: .4rem; align-items: center; margin-bottom: 1.6rem; }
+.proj-topo h1 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -.01em; margin: .2rem 0 .8rem; }
+.proj-desc { font-size: 1.12rem; max-width: 46rem; margin: 0 0 1.4rem; color: var(--tinta-2); }
+.proj-topo .carimbo-dados { margin-top: 1.8rem; }
+.proj-topo .ramos { margin: 1rem 0 0; font-size: .92rem; }
+.proj-fases-nav { margin-top: 1.8rem; }
+.proj-fases-nav > p { font: 600 .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2); margin: 0 0 .5rem; }
+
+.fase-secao { padding: 3rem 0; border-bottom: 1.5px solid var(--tinta); }
+.fase-secao.pendente { opacity: .7; }
+.fase-cabeca { display: grid; grid-template-columns: 3rem 1fr; gap: 1.6rem; align-items: start; }
+.fase-cabeca .area-num.grande { font-size: 2.8rem; }
+.fase-cabeca h2 { font-size: clamp(1.4rem, 2.8vw, 1.8rem); }
+.fase-cabeca .fase-pergunta { margin: .3rem 0 0; }
+.fase-meta { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-top: .7rem; font-size: .9rem; }
+.fase-meta .fase-entrega-tag { font: 600 .68rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-2); margin-right: .3rem; }
+.fase-corpo { margin: 1.6rem 0 0 4.6rem; max-width: 50rem; }
+.fase-corpo p { margin: 0 0 1rem; }
+.fase-corpo ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.fase-corpo li { margin-bottom: .35rem; }
+.fase-vazia {
+    display: flex; align-items: center; gap: .7rem; padding: 1rem 1.2rem;
+    border: 1.5px dashed var(--linha); border-radius: var(--raio); font: 500 .88rem var(--mono); color: var(--tinta-2);
+}
+.tabela-rolagem { overflow-x: auto; margin: 0 0 1.2rem; }
+.fase-corpo table { border-collapse: collapse; width: 100%; background: var(--papel); font-size: .92rem; }
+.fase-corpo th, .fase-corpo td { border: 1.5px solid var(--tinta); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+.fase-corpo th { background: var(--papel-2); font: 600 .75rem var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.fase-corpo figure { margin: 0 0 1.2rem; border: 1.5px solid var(--tinta); background: #fff; }
+.fase-corpo figure img { width: 100%; height: auto; }
+.fase-corpo figcaption { padding: .55rem .8rem; border-top: 1.5px solid var(--tinta); font: 400 .85rem var(--mono); color: var(--tinta-2); background: var(--papel); }
+.fase-arquivos { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: .6rem; }
+.proj-vazio { padding: 5rem 0; }
 .projeto-vazio {
     grid-column: 1 / -1; display: flex; align-items: center; gap: .8rem;
     padding: 1.1rem 1.2rem; border: 1.5px dashed var(--linha); border-radius: var(--raio);
@@ -244,7 +308,9 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
     .nav-links.aberto { display: flex; }
     .nav-links a { display: block; padding: .9rem 1.25rem; }
     .area-cabeca { grid-template-columns: 1fr; gap: .8rem; }
-    .experiencia, .projetos-grid { margin-left: 0; }
+    .experiencia, .projetos-grid, .fase-corpo { margin-left: 0; }
+    .fase-cabeca { grid-template-columns: 1fr; gap: .6rem; }
+    .barra-fases.com-nomes { grid-template-columns: repeat(3, 1fr); }
     .ferramentas-grid { grid-template-columns: 1fr; }
     .secao { padding: 3.5rem 0; }
 }
