@@ -1555,6 +1555,202 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "112",
+        "titulo": "Curvas CCT",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "É a TTT da vida real: o aço esfria sem parar, e as curvas descem e andam para a direita.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            227,
+            207,
+            234,
+            165
+        ]
+    },
+    {
+        "num": "113",
+        "titulo": "Recozimento",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Esquenta e deixa esfriar no forno: o aço fica mole, dúctil e sem tensões, pronto para trabalhar.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            211,
+            230,
+            222,
+            189
+        ]
+    },
+    {
+        "num": "114",
+        "titulo": "Normalização",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Aquece um pouco mais e esfria ao ar: grão fino e estrutura igual em toda a peça.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            207,
+            207,
+            258,
+            140
+        ]
+    },
+    {
+        "num": "115",
+        "titulo": "Têmpera",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Resfriar rápido prende o carbono dentro do ferro: nasce a martensita, dura e quebradiça.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            249,
+            257,
+            247,
+            165
+        ]
+    },
+    {
+        "num": "116",
+        "titulo": "Revenimento",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Reaquecer a martensita troca um pouco de dureza por muita tenacidade; quem manda é a temperatura.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; Shigley, Projeto de Engenharia Mecânica",
+        "alturas": [
+            249,
+            207,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "117",
+        "titulo": "Austêmpera e martêmpera",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Um banho quente no meio do caminho evita trinca: em uma vira bainita, na outra só iguala a temperatura.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            212,
+            206,
+            220,
+            189
+        ]
+    },
+    {
+        "num": "118",
+        "titulo": "Temperabilidade e ensaio Jominy",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Dureza máxima vem do carbono; até que profundidade ela chega vem dos elementos de liga.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; ASTM A255",
+        "alturas": [
+            227,
+            227,
+            247,
+            165
+        ]
+    },
+    {
+        "num": "119",
+        "titulo": "Cementação",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Carbono entra pela superfície de um aço mole: fora fica duro contra desgaste, dentro continua tenaz.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            208,
+            231,
+            253,
+            190
+        ]
+    },
+    {
+        "num": "120",
+        "titulo": "Nitretação",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Nitrogênio a 520 °C endurece a superfície sem têmpera: a peça pronta quase não empena.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            266,
+            231,
+            298,
+            193
+        ]
+    },
+    {
+        "num": "121",
+        "titulo": "Têmpera por indução",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Uma bobina esquenta só a casca em segundos; quanto maior a frequência, mais fina a camada.",
+        "ref": "Chiaverini, Aços e Ferros Fundidos",
+        "alturas": [
+            254,
+            230,
+            207,
+            169
+        ]
+    },
+    {
+        "num": "122",
+        "titulo": "Preparação metalográfica",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Metalografia é polir até virar espelho e atacar para o contraste aparecer; pressa cria defeitos falsos.",
+        "ref": "Colpaert, Metalografia dos Produtos Siderúrgicos Comuns; ASTM E3",
+        "alturas": [
+            253,
+            207,
+            285,
+            169
+        ]
+    },
+    {
+        "num": "123",
+        "titulo": "Tamanho de grão",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Conte quantos contornos uma linha cruza: grão pequeno significa mais resistência e mais tenacidade.",
+        "ref": "ASTM E112; Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            251,
+            207,
+            263,
+            143
+        ]
+    },
+    {
+        "num": "124",
+        "titulo": "Microestruturas dos aços",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "O mesmo aço muda de cara conforme o resfriamento, e a cara diz a dureza.",
+        "ref": "Colpaert, Metalografia dos Produtos Siderúrgicos Comuns; Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            208,
+            207,
+            222,
+            217
+        ]
+    },
+    {
+        "num": "125",
+        "titulo": "Sensitização de inoxidáveis",
+        "tema": "Tratamentos Térmicos e Metalografia",
+        "cor": "#b3400f",
+        "resumo": "Entre 450 e 850 °C o cromo vai para os contornos formar carboneto; ao lado deles o inox deixa de ser inox.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; ASTM A262",
+        "alturas": [
+            170,
+            207,
+            205,
+            189
+        ]
+    },
+    {
         "num": "144",
         "titulo": "Ciclo de Carnot",
         "tema": "Termodinâmica",
