@@ -2871,6 +2871,62 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "206",
+        "titulo": "Classificação das bombas",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Turbobombas dão velocidade ao líquido e depois a trocam por pressão; bombas volumétricas prendem um volume e o empurram.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            314,
+            256,
+            240,
+            217
+        ]
+    },
+    {
+        "num": "207",
+        "titulo": "Triângulos de velocidade",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "No rotor, a velocidade absoluta é a soma da velocidade do metal com a velocidade do líquido em relação à pá.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            294,
+            278,
+            305,
+            189
+        ]
+    },
+    {
+        "num": "208",
+        "titulo": "Equação de Euler das turbomáquinas",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "O torque no eixo é a variação da quantidade de movimento angular do líquido entre a entrada e a saída do rotor.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            293,
+            253,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "209",
+        "titulo": "Curvas de bombas centrífugas",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "A curva do fabricante mostra tudo que a bomba faz em cada vazão: altura, rendimento, potência e NPSH requerido.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            294,
+            257,
+            267,
+            193
+        ]
+    },
+    {
         "num": "210",
         "titulo": "Curva do sistema e ponto de operação",
         "tema": "Máquinas de Fluxo",
@@ -2882,6 +2938,216 @@ export const MAPAS = [
             253,
             260,
             217
+        ]
+    },
+    {
+        "num": "211",
+        "titulo": "NPSH e cavitação",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Se a pressão na entrada do rotor cai até a pressão de vapor, o líquido ferve e as bolhas implodem no metal.",
+        "ref": "White, Mecânica dos Fluidos; Macintyre, Bombas e Instalações de Bombeamento; ANSI/HI 9.6.1",
+        "alturas": [
+            294,
+            327,
+            306,
+            278
+        ]
+    },
+    {
+        "num": "212",
+        "titulo": "Bombas em série e paralelo",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Em série somam-se as alturas na mesma vazão; em paralelo somam-se as vazões na mesma altura.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            212,
+            253,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "213",
+        "titulo": "Leis de afinidade",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Mudou a rotação? A vazão muda na mesma proporção, a altura ao quadrado e a potência ao cubo.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            253,
+            230,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "214",
+        "titulo": "Rotação específica",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Um número só, feito com n, Q e H do melhor rendimento, indica o formato de rotor que rende mais.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            254,
+            257,
+            265,
+            217
+        ]
+    },
+    {
+        "num": "215",
+        "titulo": "Potência e rendimento de bombas",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Da tomada ao líquido, a energia passa por motor e bomba; cada etapa cobra a sua perda.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            294,
+            282,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "216",
+        "titulo": "Bombas de deslocamento positivo",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "A cada volta sai o mesmo volume; a pressão é a que a linha exigir, até algo ceder.",
+        "ref": "Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            294,
+            231,
+            272,
+            193
+        ]
+    },
+    {
+        "num": "217",
+        "titulo": "Ventiladores",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Movem gás com pequeno aumento de pressão; o ponto de trabalho é o cruzamento da curva do ventilador com a do duto.",
+        "ref": "Macintyre, Ventilação Industrial e Controle da Poluição",
+        "alturas": [
+            295,
+            282,
+            202,
+            217
+        ]
+    },
+    {
+        "num": "218",
+        "titulo": "Compressores alternativos",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "O pistão aspira, comprime e descarrega; o gás preso no espaço morto se expande e rouba parte da aspiração.",
+        "ref": "Rodrigues, Compressores Industriais",
+        "alturas": [
+            295,
+            231,
+            222,
+            217
+        ]
+    },
+    {
+        "num": "219",
+        "titulo": "Compressores centrífugos",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "O impelidor acelera o gás e o difusor freia o fluxo, trocando velocidade por pressão.",
+        "ref": "Rodrigues, Compressores Industriais",
+        "alturas": [
+            293,
+            231,
+            309,
+            193
+        ]
+    },
+    {
+        "num": "220",
+        "titulo": "Surge em compressores",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Com vazão baixa demais, o gás volta pelo compressor e o fluxo oscila com violência; é preciso manter vazão mínima.",
+        "ref": "Rodrigues, Compressores Industriais",
+        "alturas": [
+            253,
+            257,
+            302,
+            217
+        ]
+    },
+    {
+        "num": "221",
+        "titulo": "Compressão em estágios",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Comprimir em etapas e resfriar no caminho aproxima o processo da isoterma e poupa trabalho.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            294,
+            231,
+            262,
+            189
+        ]
+    },
+    {
+        "num": "222",
+        "titulo": "Turbina Pelton",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Um jato livre bate em conchas e volta quase para trás; serve para queda alta e vazão pequena.",
+        "ref": "Macintyre, Máquinas Motrizes Hidráulicas",
+        "alturas": [
+            295,
+            282,
+            305,
+            193
+        ]
+    },
+    {
+        "num": "223",
+        "titulo": "Turbina Francis",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "A água entra radial pelas palhetas diretrizes, gira o rotor e sai axial pelo tubo de sucção; usa pressão e velocidade.",
+        "ref": "Macintyre, Máquinas Motrizes Hidráulicas",
+        "alturas": [
+            294,
+            253,
+            182,
+            217
+        ]
+    },
+    {
+        "num": "224",
+        "titulo": "Turbina Kaplan",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Uma hélice com pás que giram no cubo; serve para queda baixa, vazão grande e carga variável.",
+        "ref": "Macintyre, Máquinas Motrizes Hidráulicas",
+        "alturas": [
+            294,
+            207,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "225",
+        "titulo": "Selos mecânicos e gaxetas",
+        "tema": "Máquinas de Fluxo",
+        "cor": "#0a63a8",
+        "resumo": "Os dois vedam o eixo girante: a gaxeta aperta anéis e precisa gotejar; o selo desliza duas faces planas sobre um filme fino.",
+        "ref": "API 682; Macintyre, Bombas e Instalações de Bombeamento",
+        "alturas": [
+            293,
+            282,
+            247,
+            213
         ]
     },
     {
