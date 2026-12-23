@@ -351,6 +351,230 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "026",
+        "titulo": "Cinemática retilínea",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Velocidade é a inclinação da posição e aceleração é a inclinação da velocidade; as áreas fazem o caminho de volta.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            253,
+            230,
+            209,
+            193
+        ]
+    },
+    {
+        "num": "027",
+        "titulo": "Movimento curvilíneo em x e y",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "No lançamento, dois movimentos ao mesmo tempo: de lado, constante; para cima, freado pela gravidade.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            254,
+            207,
+            230,
+            143
+        ]
+    },
+    {
+        "num": "028",
+        "titulo": "Componentes normal e tangencial",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Em curva há duas acelerações: uma muda a rapidez, outra muda a direção e aponta para dentro.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            208,
+            207,
+            232,
+            193
+        ]
+    },
+    {
+        "num": "029",
+        "titulo": "Coordenadas polares",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Quando algo gira e se estica ao mesmo tempo, siga a distância r e o ângulo θ.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            254,
+            207,
+            273,
+            165
+        ]
+    },
+    {
+        "num": "030",
+        "titulo": "Movimento relativo",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "A velocidade de B vista por A é a de B menos a de A: é o que o motorista de A enxerga.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            207,
+            227,
+            225,
+            143
+        ]
+    },
+    {
+        "num": "031",
+        "titulo": "Movimento dependente com polias",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "O cabo não estica: o que um lado ganha, o outro perde; conte os trechos que seguram a carga.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            226,
+            206,
+            266,
+            189
+        ]
+    },
+    {
+        "num": "032",
+        "titulo": "Segunda lei de Newton",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Some as forças de um corpo livre: o que sobrar é massa vezes aceleração.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            254,
+            230,
+            226,
+            169
+        ]
+    },
+    {
+        "num": "033",
+        "titulo": "Trabalho e energia de partículas",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Força ao longo do caminho muda a energia de movimento; o tempo nem entra na conta.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            254,
+            230,
+            230,
+            169
+        ]
+    },
+    {
+        "num": "034",
+        "titulo": "Conservação de energia",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Sem atrito, altura, velocidade e mola trocam energia entre si, mas o total não muda.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            249,
+            207,
+            209,
+            140
+        ]
+    },
+    {
+        "num": "035",
+        "titulo": "Potência e eficiência",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Potência é a pressa do trabalho: a mesma carga mais rápida pede motor maior.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            254,
+            206,
+            254,
+            169
+        ]
+    },
+    {
+        "num": "036",
+        "titulo": "Impulso e quantidade de movimento",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Força durante um tempo muda a quantidade de movimento; alongar o tempo é o que salva no impacto.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            251,
+            207,
+            254,
+            143
+        ]
+    },
+    {
+        "num": "037",
+        "titulo": "Impacto central",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "O choque conserva a quantidade de movimento; quanto a energia sobra depende do coeficiente de restituição.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            227,
+            206,
+            209,
+            165
+        ]
+    },
+    {
+        "num": "038",
+        "titulo": "Impacto oblíquo",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Na linha do choque vale a restituição; de lado, sem atrito, nada muda.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            212,
+            207,
+            210,
+            165
+        ]
+    },
+    {
+        "num": "039",
+        "titulo": "Momento angular",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "É a quantidade de movimento com braço: sem torque externo, encolher o raio faz girar mais rápido.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            211,
+            207,
+            254,
+            169
+        ]
+    },
+    {
+        "num": "040",
+        "titulo": "Rotação em torno de eixo fixo",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Todos os pontos giram o mesmo ângulo; quem está mais longe do eixo anda mais.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            249,
+            206,
+            238,
+            169
+        ]
+    },
+    {
+        "num": "041",
+        "titulo": "Movimento plano geral",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Todo movimento no plano é andar com um ponto e girar em volta dele.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            171,
+            207,
+            234,
+            190
+        ]
+    },
+    {
         "num": "042",
         "titulo": "Centro instantâneo de rotação",
         "tema": "Dinâmica",
@@ -362,6 +586,118 @@ export const MAPAS = [
             231,
             246,
             143
+        ]
+    },
+    {
+        "num": "043",
+        "titulo": "Aceleração no movimento plano",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "A aceleração entre dois pontos do mesmo corpo tem duas partes: uma que aponta para dentro e outra de lado.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            210,
+            231,
+            278,
+            193
+        ]
+    },
+    {
+        "num": "044",
+        "titulo": "Aceleração de Coriolis",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Quem anda sobre algo que gira sente um empurrão de lado, mesmo com tudo constante.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            211,
+            207,
+            238,
+            189
+        ]
+    },
+    {
+        "num": "045",
+        "titulo": "Momento de inércia de massa",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Mede a teimosia para girar: massa longe do eixo pesa pelo quadrado da distância.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            253,
+            207,
+            207,
+            143
+        ]
+    },
+    {
+        "num": "046",
+        "titulo": "Equações do movimento plano",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Força empurra o centro de massa; momento gira em volta dele: são três equações por corpo.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            211,
+            230,
+            232,
+            169
+        ]
+    },
+    {
+        "num": "047",
+        "titulo": "Rolamento sem deslizamento",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Na rampa, ganha quem gasta menos energia girando; massa e tamanho não importam.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            212,
+            207,
+            250,
+            169
+        ]
+    },
+    {
+        "num": "048",
+        "titulo": "Energia de corpos rígidos",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "A energia se divide entre andar e girar; por isso roda que rola desce mais devagar que bloco que desliza.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            253,
+            206,
+            222,
+            189
+        ]
+    },
+    {
+        "num": "049",
+        "titulo": "Impulso angular de corpos rígidos",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Torque durante um tempo muda o giro; quando duas peças se acoplam, o giro se reparte.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            211,
+            207,
+            253,
+            169
+        ]
+    },
+    {
+        "num": "050",
+        "titulo": "Efeito giroscópico",
+        "tema": "Dinâmica",
+        "cor": "#a8326b",
+        "resumo": "Um rotor girando não obedece: empurre-o para um lado e ele vira para o outro, a 90°.",
+        "ref": "Hibbeler, Dinâmica",
+        "alturas": [
+            251,
+            207,
+            254,
+            189
         ]
     },
     {
