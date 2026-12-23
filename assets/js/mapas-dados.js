@@ -2185,6 +2185,272 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "157",
+        "titulo": "Rankine com reaquecimento",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O vapor expande um pouco, volta à caldeira para esquentar de novo e expande até o fim: sai mais seco e produz mais.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            252,
+            256,
+            289,
+            189
+        ]
+    },
+    {
+        "num": "158",
+        "titulo": "Rankine regenerativo",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Um pouco de vapor é desviado da turbina para esquentar a água de alimentação; a caldeira gasta menos.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            253,
+            230,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "159",
+        "titulo": "Cogeração",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "A mesma queima gera eletricidade e vapor para o processo; o calor que iria para a torre vira produto.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            231,
+            285,
+            193
+        ]
+    },
+    {
+        "num": "160",
+        "titulo": "Ciclo Brayton",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Comprime ar, queima combustível a pressão constante e expande na turbina; boa parte do trabalho volta para o compressor.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            288,
+            227,
+            289,
+            217
+        ]
+    },
+    {
+        "num": "161",
+        "titulo": "Brayton com regeneração",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O escape ainda quente aquece o ar que sai do compressor; a câmara queima menos para chegar à mesma temperatura.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            207,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "162",
+        "titulo": "Ciclo combinado",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O escape da turbina a gás ainda ferve água: o ciclo a vapor aproveita o que o Brayton jogaria fora.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            252,
+            231,
+            260,
+            165
+        ]
+    },
+    {
+        "num": "163",
+        "titulo": "Ciclo Otto",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Modelo do motor de centelha: comprime a mistura, solta o calor de uma vez com volume quase parado e expande.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            207,
+            285,
+            217
+        ]
+    },
+    {
+        "num": "164",
+        "titulo": "Ciclo Diesel",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Só o ar é comprimido; ele fica tão quente que o combustível injetado queima sozinho, com pressão quase constante.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            206,
+            263,
+            189
+        ]
+    },
+    {
+        "num": "165",
+        "titulo": "Ciclo dual",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Divide a queima em duas partes, uma a volume constante e outra a pressão constante: é o que mais lembra o motor real.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            206,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "166",
+        "titulo": "Motores de quatro tempos",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Admite, comprime, expande e exaure: um ciclo de trabalho a cada duas voltas do virabrequim.",
+        "ref": "Heywood, Internal Combustion Engine Fundamentals",
+        "alturas": [
+            290,
+            231,
+            242,
+            193
+        ]
+    },
+    {
+        "num": "167",
+        "titulo": "Motores de dois tempos",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Faz tudo em uma volta: enquanto os gases saem pela janela de escape, a mistura nova entra e os empurra.",
+        "ref": "Heywood, Internal Combustion Engine Fundamentals",
+        "alturas": [
+            253,
+            257,
+            226,
+            217
+        ]
+    },
+    {
+        "num": "168",
+        "titulo": "Parâmetros de desempenho de motores",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Torque, potência, pressão média e consumo específico permitem comparar motores de qualquer tamanho.",
+        "ref": "Heywood, Internal Combustion Engine Fundamentals",
+        "alturas": [
+            271,
+            206,
+            309,
+            189
+        ]
+    },
+    {
+        "num": "169",
+        "titulo": "Turboalimentação",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Os gases de escape movem uma turbina que empurra mais ar para o cilindro: mais ar, mais combustível, mais potência.",
+        "ref": "Heywood, Internal Combustion Engine Fundamentals",
+        "alturas": [
+            269,
+            231,
+            266,
+            213
+        ]
+    },
+    {
+        "num": "170",
+        "titulo": "Caldeiras flamotubulares",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O fogo passa por dentro dos tubos e a água fica em volta; simples e robusta, para pressão e vazão moderadas.",
+        "ref": "Bazzo, Geração de Vapor; NR-13",
+        "alturas": [
+            250,
+            227,
+            266,
+            238
+        ]
+    },
+    {
+        "num": "171",
+        "titulo": "Caldeiras aquatubulares",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "A água passa por dentro dos tubos e o fogo por fora; aguenta alta pressão, grande vazão e superaquecimento.",
+        "ref": "Bazzo, Geração de Vapor",
+        "alturas": [
+            271,
+            282,
+            206,
+            213
+        ]
+    },
+    {
+        "num": "172",
+        "titulo": "Rendimento de caldeiras",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Pode-se medir o que entra e sai, ou somar as perdas; o método das perdas mostra onde economizar.",
+        "ref": "EN 12952 e 12953; Bazzo, Geração de Vapor",
+        "alturas": [
+            270,
+            207,
+            232,
+            190
+        ]
+    },
+    {
+        "num": "173",
+        "titulo": "Turbinas a vapor",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O vapor acelera em bocais e empurra palhetas; na de ação a pressão cai só no bocal, na de reação cai também no rotor.",
+        "ref": "Dixon e Hall, Fluid Mechanics and Thermodynamics of Turbomachinery; Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            231,
+            265,
+            193
+        ]
+    },
+    {
+        "num": "174",
+        "titulo": "Turbinas a gás",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "Compressor axial, câmaras de combustão e turbina no mesmo eixo; a potência cai em dia quente porque o ar fica rarefeito.",
+        "ref": "Boyce, Gas Turbine Engineering Handbook. Correção típica; use a do fabricante",
+        "alturas": [
+            285,
+            207,
+            245,
+            217
+        ]
+    },
+    {
+        "num": "175",
+        "titulo": "Condensadores e torres de resfriamento",
+        "tema": "Máquinas Térmicas",
+        "cor": "#c94a00",
+        "resumo": "O condensador cria o vácuo que dá força à turbina; a torre joga o calor no ar evaporando um pouco da água.",
+        "ref": "Çengel e Boles, Termodinâmica; Bazzo, Geração de Vapor",
+        "alturas": [
+            295,
+            207,
+            309,
+            217
+        ]
+    },
+    {
         "num": "189",
         "titulo": "Diagrama de Moody",
         "tema": "Mecânica dos Fluidos",
