@@ -1191,6 +1191,216 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "086",
+        "titulo": "Estruturas CCC, CFC e HC",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Metais empilham átomos de três jeitos principais; o arranjo decide se o metal amassa fácil ou não.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            294,
+            227,
+            246,
+            213
+        ]
+    },
+    {
+        "num": "087",
+        "titulo": "Índices de Miller",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Três números pequenos dizem a orientação de um plano ou de uma direção dentro do cristal.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            270,
+            227,
+            269,
+            213
+        ]
+    },
+    {
+        "num": "088",
+        "titulo": "Fator de empacotamento",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "É a parte da célula ocupada de verdade por átomos; o resto é vazio, onde cabem átomos pequenos como o carbono.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            269,
+            231,
+            226,
+            213
+        ]
+    },
+    {
+        "num": "089",
+        "titulo": "Defeitos cristalinos",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Nenhum cristal é perfeito, e ainda bem: os defeitos permitem deformar, endurecer e difundir.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            253,
+            257,
+            249,
+            165
+        ]
+    },
+    {
+        "num": "090",
+        "titulo": "Discordâncias e escorregamento",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Metal escoa como tapete com uma ruga: a discordância anda e o cristal desliza sem quebrar todas as ligações de uma vez.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            253,
+            207,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "091",
+        "titulo": "Difusão e leis de Fick",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Átomos andam do lugar cheio para o vazio, e com calor andam muito mais depressa; é a base da cementação.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            294,
+            207,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "092",
+        "titulo": "Curva tensão-deformação",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "O ensaio de tração conta a vida inteira do material: estica elástico, escoa, encrua, estrangula e rompe.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            253,
+            231,
+            287,
+            189
+        ]
+    },
+    {
+        "num": "093",
+        "titulo": "Dureza e escalas",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Mede a resistência a ser marcado: rápida, barata e quase não estraga a peça.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; ASTM E10, E18, E92",
+        "alturas": [
+            251,
+            227,
+            230,
+            193
+        ]
+    },
+    {
+        "num": "094",
+        "titulo": "Tenacidade e ensaio Charpy",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Um martelo quebra uma barrinha com entalhe; quanto menos ele sobe depois, mais energia a peça engoliu.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; ISO 148-1",
+        "alturas": [
+            254,
+            207,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "095",
+        "titulo": "Transição dúctil-frágil",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Alguns aços que dobram no calor quebram como vidro no frio; o que muda é a temperatura.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; EN 10025-2",
+        "alturas": [
+            254,
+            303,
+            278,
+            274
+        ]
+    },
+    {
+        "num": "096",
+        "titulo": "Encruamento",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Amassar a frio enche o metal de discordâncias que se travam: fica mais forte e menos dúctil.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            254,
+            231,
+            202,
+            169
+        ]
+    },
+    {
+        "num": "097",
+        "titulo": "Recuperação e recristalização",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Aquecer metal encruado apaga o encruamento em três fases: alivia, renova os grãos e, se passar do ponto, engrossa.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            250,
+            231,
+            243,
+            189
+        ]
+    },
+    {
+        "num": "098",
+        "titulo": "Endurecimento por solução sólida",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Átomos estranhos espalhados na rede a deformam e atrapalham as discordâncias.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            251,
+            231,
+            293,
+            189
+        ]
+    },
+    {
+        "num": "099",
+        "titulo": "Endurecimento por precipitação",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Dissolve, congela e envelhece: partículas minúsculas nascem no grão e barram as discordâncias.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            254,
+            207,
+            222,
+            213
+        ]
+    },
+    {
+        "num": "100",
+        "titulo": "Regra das fases e da alavanca",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "A regra das fases diz quantas variáveis dá para mexer; a da alavanca diz quanto há de cada fase.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            294,
+            207,
+            283,
+            217
+        ]
+    },
+    {
         "num": "101",
         "titulo": "Diagrama ferro-carbono",
         "tema": "Ciência dos Materiais",
@@ -1202,6 +1412,132 @@ export const MAPAS = [
             330,
             274,
             213
+        ]
+    },
+    {
+        "num": "102",
+        "titulo": "Aços hipo e hipereutetoides",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Abaixo de 0,76% de carbono sobra ferrita; acima sobra cementita nos contornos, que endurece e fragiliza.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            250,
+            227,
+            200,
+            169
+        ]
+    },
+    {
+        "num": "103",
+        "titulo": "Ferros fundidos",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Têm mais de 2,14% de carbono; o formato da grafita manda em tudo.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; ISO 185, ISO 1083",
+        "alturas": [
+            250,
+            227,
+            198,
+            143
+        ]
+    },
+    {
+        "num": "104",
+        "titulo": "Aços inoxidáveis",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Com 10,5% de cromo ou mais, nasce uma película invisível que se refaz sozinha quando riscada.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais; AWS A5.4",
+        "alturas": [
+            270,
+            257,
+            242,
+            140
+        ]
+    },
+    {
+        "num": "105",
+        "titulo": "Ligas de alumínio",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Um terço do peso do aço; umas endurecem por amassar, outras por tratamento térmico.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            249,
+            207,
+            292,
+            169
+        ]
+    },
+    {
+        "num": "106",
+        "titulo": "Ligas de cobre",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Conduzem bem e resistem à corrosão; o nome muda conforme o elemento que entra.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            250,
+            257,
+            285,
+            220
+        ]
+    },
+    {
+        "num": "107",
+        "titulo": "Polímeros",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "São cadeias enormes emaranhadas; se deslizam, o plástico derrete, se estão amarradas, ele degrada sem derreter.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            253,
+            230,
+            222,
+            213
+        ]
+    },
+    {
+        "num": "108",
+        "titulo": "Cerâmicas",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Duras, leves e resistentes ao calor, mas sem escorregamento: qualquer trinca pequena decide a quebra.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            253,
+            206,
+            245,
+            189
+        ]
+    },
+    {
+        "num": "109",
+        "titulo": "Compósitos e regra das misturas",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "A fibra carrega, a matriz segura e distribui; a direção da fibra vale mais que a quantidade.",
+        "ref": "Callister e Rethwisch, Ciência e Engenharia de Materiais",
+        "alturas": [
+            247,
+            227,
+            239,
+            165
+        ]
+    },
+    {
+        "num": "110",
+        "titulo": "Seleção de materiais e índices de Ashby",
+        "tema": "Ciência dos Materiais",
+        "cor": "#8a4b08",
+        "resumo": "Escolher material é maximizar uma razão de propriedades, que depende da forma da peça e do que se quer.",
+        "ref": "Ashby, Seleção de Materiais no Projeto Mecânico",
+        "alturas": [
+            253,
+            207,
+            300,
+            189
         ]
     },
     {
