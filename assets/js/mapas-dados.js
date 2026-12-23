@@ -3151,6 +3151,48 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "226",
+        "titulo": "Modos de transferência de calor",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Calor passa de três jeitos: pela matéria parada, carregado por um fluido e por luz invisível.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            251,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "227",
+        "titulo": "Lei de Fourier",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "O calor desce a ladeira da temperatura; quanto mais íngreme a ladeira e melhor o condutor, mais calor passa.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            254,
+            207,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "228",
+        "titulo": "Condução em parede plana",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Em regime permanente e sem geração, a temperatura cai em linha reta dentro da parede.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            251,
+            227,
+            307,
+            165
+        ]
+    },
+    {
         "num": "229",
         "titulo": "Resistência térmica em série",
         "tema": "Transferência de Calor",
@@ -3162,6 +3204,370 @@ export const MAPAS = [
             207,
             249,
             193
+        ]
+    },
+    {
+        "num": "230",
+        "titulo": "Condução em cilindros",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "No tubo a área cresce para fora, então a temperatura cai em curva de logaritmo, mais íngreme por dentro.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            270,
+            207,
+            270,
+            193
+        ]
+    },
+    {
+        "num": "231",
+        "titulo": "Raio crítico de isolamento",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Em fio fino, isolar um pouco aumenta a perda: a área cresce mais rápido do que a resistência.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            227,
+            262,
+            189
+        ]
+    },
+    {
+        "num": "232",
+        "titulo": "Geração interna de calor",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Se o calor nasce dentro da peça, o centro é o ponto mais quente e o perfil vira uma parábola.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            251,
+            207,
+            287,
+            213
+        ]
+    },
+    {
+        "num": "233",
+        "titulo": "Aletas",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Quando o ar é ruim de troca, aumenta-se a área; mas a ponta da aleta esfria e rende menos.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            295,
+            207,
+            273,
+            193
+        ]
+    },
+    {
+        "num": "234",
+        "titulo": "Condução transiente e Biot",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Se a peça conduz bem por dentro, ela esfria toda junta e a conta vira uma exponencial.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            207,
+            298,
+            143
+        ]
+    },
+    {
+        "num": "235",
+        "titulo": "Cartas de Heisler",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Para peça grossa, a carta dá a temperatura do centro em função do tempo, sem resolver equação.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            250,
+            207,
+            313,
+            165
+        ]
+    },
+    {
+        "num": "236",
+        "titulo": "Condução bidimensional",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Em cantos e tubos enterrados o calor faz curva; um fator de forma resume o desenho inteiro.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            269,
+            207,
+            270,
+            189
+        ]
+    },
+    {
+        "num": "237",
+        "titulo": "Lei do resfriamento de Newton",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "A fórmula é simples; o trabalho todo está em descobrir o h.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            251,
+            257,
+            206,
+            193
+        ]
+    },
+    {
+        "num": "238",
+        "titulo": "Números adimensionais da convecção",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Cada um compara dois efeitos; com eles, um ensaio em miniatura vale para a peça grande.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            254,
+            230,
+            243,
+            193
+        ]
+    },
+    {
+        "num": "239",
+        "titulo": "Convecção externa em placa plana",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Na borda de ataque a troca é ótima; depois cai, e dá um salto quando o escoamento vira turbulento.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            250,
+            206,
+            246,
+            189
+        ]
+    },
+    {
+        "num": "240",
+        "titulo": "Convecção em cilindros",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "O fluido bate na frente, contorna e se solta atrás; em feixes, a turbulência de um tubo ajuda o seguinte.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            207,
+            286,
+            143
+        ]
+    },
+    {
+        "num": "241",
+        "titulo": "Convecção interna em tubos",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Dentro do tubo o fluido não tem para onde fugir: depois da entrada, h fica constante e a temperatura média sobe.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            252,
+            231,
+            270,
+            169
+        ]
+    },
+    {
+        "num": "242",
+        "titulo": "Convecção natural",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Sem ventilador: o fluido quente fica leve, sobe sozinho e puxa fluido novo.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            269,
+            231,
+            245,
+            189
+        ]
+    },
+    {
+        "num": "243",
+        "titulo": "Ebulição",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Bolhas trocam calor como nada mais; mas se o vapor formar um tapete, a parede perde a água e queima.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            207,
+            256,
+            169
+        ]
+    },
+    {
+        "num": "244",
+        "titulo": "Condensação",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "O vapor vira água na parede fria e solta muito calor; a própria película que se forma atrapalha.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            206,
+            285,
+            143
+        ]
+    },
+    {
+        "num": "245",
+        "titulo": "Radiação de corpo negro",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Todo corpo brilha; quanto mais quente, muito mais energia e mais curta a onda.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            270,
+            207,
+            239,
+            169
+        ]
+    },
+    {
+        "num": "246",
+        "titulo": "Emissividade e superfícies cinzentas",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Superfície real emite só uma parte do que o corpo negro emitiria; o acabamento conta mais que o metal.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            253,
+            207,
+            250,
+            169
+        ]
+    },
+    {
+        "num": "247",
+        "titulo": "Fator de forma",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "É a parte da radiação que sai de uma superfície e acerta a outra; só depende da geometria.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            249,
+            231,
+            272,
+            143
+        ]
+    },
+    {
+        "num": "248",
+        "titulo": "Troca radiativa entre superfícies",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Radiação também vira circuito: cada superfície cinzenta e cada espaço oferecem uma resistência.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            266,
+            207,
+            287,
+            169
+        ]
+    },
+    {
+        "num": "249",
+        "titulo": "Trocadores e coeficiente global",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Entre os dois fluidos há filme, parede e filme; quem manda é o lado de pior troca.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            288,
+            206,
+            225,
+            169
+        ]
+    },
+    {
+        "num": "250",
+        "titulo": "Método LMTD",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "A diferença de temperatura muda ao longo do trocador; a média certa é a logarítmica.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            286,
+            231,
+            290,
+            190
+        ]
+    },
+    {
+        "num": "251",
+        "titulo": "Método efetividade-NTU",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Compara o calor trocado com o máximo possível; dá as saídas sem tentativa e erro.",
+        "ref": "Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            272,
+            206,
+            309,
+            143
+        ]
+    },
+    {
+        "num": "252",
+        "titulo": "Trocador casco e tubo",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "O cavalo de batalha da indústria: aguenta pressão, temperatura e sujeira.",
+        "ref": "Kern, Processos de Transmissão de Calor; TEMA",
+        "alturas": [
+            254,
+            207,
+            202,
+            193
+        ]
+    },
+    {
+        "num": "253",
+        "titulo": "Trocador de placas",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Chapas finas onduladas apertadas em pilha: pouco espaço, muita turbulência e fácil de abrir.",
+        "ref": "Kakaç, Heat Exchangers; Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            294,
+            207,
+            285,
+            190
+        ]
+    },
+    {
+        "num": "254",
+        "titulo": "Incrustação em trocadores",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Uma casca fina de sujeira vale como parede grossa de isolante; projeta-se já contando com ela.",
+        "ref": "Kern, Processos de Transmissão de Calor; TEMA",
+        "alturas": [
+            253,
+            207,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "255",
+        "titulo": "Isolamento térmico industrial",
+        "tema": "Transferência de Calor",
+        "cor": "#bf2f1f",
+        "resumo": "Mais espessura economiza cada vez menos energia e custa cada vez mais: há um ponto ótimo.",
+        "ref": "ASTM C680; ISO 13732-1; Incropera e DeWitt, Fundamentos de Transferência de Calor e de Massa",
+        "alturas": [
+            254,
+            257,
+            229,
+            189
         ]
     },
     {
