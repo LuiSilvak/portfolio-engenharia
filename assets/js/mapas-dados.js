@@ -701,6 +701,314 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "051",
+        "titulo": "Tensão normal",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "É a força perpendicular ao corte dividida pela área: a mesma carga maltrata mais uma peça fina.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            231,
+            287,
+            189
+        ]
+    },
+    {
+        "num": "052",
+        "titulo": "Tensão de cisalhamento",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Aparece quando duas partes tentam deslizar uma sobre a outra; contar os planos de corte é metade da conta.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            254,
+            229,
+            259,
+            193
+        ]
+    },
+    {
+        "num": "053",
+        "titulo": "Deformação e lei de Hooke",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Deformação é quanto a peça esticou em relação ao tamanho original; na faixa elástica, tensão e deformação andam juntas.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            250,
+            206,
+            263,
+            189
+        ]
+    },
+    {
+        "num": "054",
+        "titulo": "Coeficiente de Poisson",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Quem estica afina: a deformação lateral é uma fração da longitudinal, com sinal trocado.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            257,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "055",
+        "titulo": "Barras com carga axial",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Cada trecho estica conforme a sua força, comprimento e área; o deslocamento da ponta é a soma.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            230,
+            254,
+            217
+        ]
+    },
+    {
+        "num": "056",
+        "titulo": "Barras estaticamente indeterminadas",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Quando há mais apoios que equações, falta uma: ela vem da geometria da deformação.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            207,
+            289,
+            193
+        ]
+    },
+    {
+        "num": "057",
+        "titulo": "Tensões térmicas",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Dilatar livre não gera tensão; ser impedido de dilatar, sim, e a força pode ser enorme.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            247,
+            231,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "058",
+        "titulo": "Concentração de tensões",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Furo, rasgo ou canto vivo desvia as linhas de força e cria um pico de tensão bem ao lado.",
+        "ref": "Peterson, Stress Concentration Factors; Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            269,
+            231,
+            263,
+            189
+        ]
+    },
+    {
+        "num": "059",
+        "titulo": "Torção em eixos circulares",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "O torque faz cada seção girar um pouco; a tensão é zero no centro e máxima na superfície.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            290,
+            227,
+            254,
+            143
+        ]
+    },
+    {
+        "num": "060",
+        "titulo": "Ângulo de torção",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Diz quanto uma ponta do eixo gira em relação à outra; muitas vezes limita o projeto antes da resistência.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            294,
+            227,
+            259,
+            193
+        ]
+    },
+    {
+        "num": "061",
+        "titulo": "Torção em tubos de parede fina",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Em perfil fechado o cisalhamento circula como água em um canal; cortar o tubo ao comprido destrói a rigidez.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            254,
+            227,
+            286,
+            217
+        ]
+    },
+    {
+        "num": "062",
+        "titulo": "Esforço normal, cortante e momento fletor",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Cortar a peça e exigir equilíbrio revela três esforços internos: puxar, cortar e dobrar.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            207,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "063",
+        "titulo": "Relações entre carga, cortante e momento",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Cortante é a inclinação do momento e carga é a inclinação do cortante: dá para desenhar os diagramas sem equações.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            231,
+            278,
+            193
+        ]
+    },
+    {
+        "num": "064",
+        "titulo": "Flexão em viga biapoiada",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "A carga no meio do vão curva a viga: em cima comprime, embaixo traciona, e a linha neutra não sente tensão.",
+        "ref": "Hibbeler, Resistência dos Materiais; Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            290,
+            253,
+            330,
+            217
+        ]
+    },
+    {
+        "num": "065",
+        "titulo": "Viga em balanço",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Presa em uma ponta e livre na outra: o maior momento está no engaste e a maior flecha na ponta.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            249,
+            231,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "066",
+        "titulo": "Viga com carga distribuída",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "O peso espalhado produz cortante em reta e momento em parábola, com máximo no meio do vão.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            249,
+            253,
+            287,
+            189
+        ]
+    },
+    {
+        "num": "067",
+        "titulo": "Cisalhamento transversal em vigas",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "O cortante tenta fazer as camadas da viga escorregarem; o pico fica na linha neutra, onde a flexão é zero.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            251,
+            207,
+            239,
+            169
+        ]
+    },
+    {
+        "num": "068",
+        "titulo": "Fluxo de cisalhamento",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "É a força por milímetro que tenta separar peças unidas; define pregos, soldas e parafusos ao longo da viga.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            284,
+            207,
+            243,
+            193
+        ]
+    },
+    {
+        "num": "069",
+        "titulo": "Flexão assimétrica",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Se a carga não age em um eixo principal, a viga dobra em duas direções e a linha neutra inclina.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            254,
+            227,
+            247,
+            213
+        ]
+    },
+    {
+        "num": "070",
+        "titulo": "Vigas compostas",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Dois materiais colados deformam juntos; trocando a seção por uma equivalente, a conta volta a ser simples.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            282,
+            207,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "071",
+        "titulo": "Carregamentos combinados",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Ache cada tensão em separado e some no mesmo ponto: normais com normais, cisalhantes com cisalhantes.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            254,
+            207,
+            243,
+            193
+        ]
+    },
+    {
+        "num": "072",
+        "titulo": "Transformação de tensões",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Girar o corte muda os números, mas não o estado de tensão: há uma direção em que o cisalhamento some.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            206,
+            222,
+            143
+        ]
+    },
+    {
         "num": "073",
         "titulo": "Círculo de Mohr para tensões",
         "tema": "Resistência dos Materiais",
@@ -712,6 +1020,174 @@ export const MAPAS = [
             207,
             226,
             193
+        ]
+    },
+    {
+        "num": "074",
+        "titulo": "Tensões principais e cisalhamento máximo",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Todo ponto tem três direções sem cisalhamento; o maior τ vem da diferença entre a maior e a menor tensão.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            207,
+            240,
+            189
+        ]
+    },
+    {
+        "num": "075",
+        "titulo": "Roseta de extensômetros",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Três sensores colados em ângulos conhecidos bastam para descobrir todas as tensões naquele ponto.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            251,
+            207,
+            222,
+            165
+        ]
+    },
+    {
+        "num": "076",
+        "titulo": "Vasos de pressão de parede fina",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "A parede fina trabalha como membrana; no cilindro, a tensão que abre o costado é o dobro da que solta a tampa.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            227,
+            280,
+            143
+        ]
+    },
+    {
+        "num": "077",
+        "titulo": "Vasos de pressão de parede espessa",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Em parede grossa a tensão não é uniforme: a camada de dentro sofre muito mais que a de fora.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            251,
+            207,
+            238,
+            193
+        ]
+    },
+    {
+        "num": "078",
+        "titulo": "Deflexão por integração",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "A curvatura é o momento dividido pela rigidez; integrando duas vezes chega-se à flecha.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            254,
+            207,
+            329,
+            169
+        ]
+    },
+    {
+        "num": "079",
+        "titulo": "Deflexão por superposição",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Se tudo é elástico, o efeito de várias cargas é a soma dos efeitos de cada uma, tirados de tabela.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            230,
+            278,
+            214
+        ]
+    },
+    {
+        "num": "080",
+        "titulo": "Flambagem de Euler",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Barra esbelta comprimida não esmaga: de repente ela entorta para o lado, bem antes de escoar.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            250,
+            227,
+            267,
+            169
+        ]
+    },
+    {
+        "num": "081",
+        "titulo": "Carga excêntrica em colunas",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Se a carga entra fora do centro, a coluna já nasce dobrada: a flecha cresce sem parar conforme chega perto da carga crítica.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            253,
+            259,
+            193
+        ]
+    },
+    {
+        "num": "082",
+        "titulo": "Energia de deformação",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "A peça guarda como mola o trabalho que recebeu; por isso uma pancada vale muito mais que o mesmo peso parado.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            253,
+            207,
+            273,
+            193
+        ]
+    },
+    {
+        "num": "083",
+        "titulo": "Teorema de Castigliano",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Derivar a energia em relação a uma força dá o deslocamento no ponto e na direção dela.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            253,
+            231,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "084",
+        "titulo": "Módulo de resistência de seções",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Com a mesma quantidade de material, a seção que joga área para longe da linha neutra aguenta muito mais flexão.",
+        "ref": "Hibbeler, Resistência dos Materiais",
+        "alturas": [
+            254,
+            257,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "085",
+        "titulo": "Critérios de Tresca e von Mises",
+        "tema": "Resistência dos Materiais",
+        "cor": "#c2273d",
+        "resumo": "Tresca olha o maior cisalhamento; von Mises olha a energia que distorce: os dois ignoram pressão igual por todos os lados.",
+        "ref": "Beer e Johnston, Mecânica dos Materiais",
+        "alturas": [
+            254,
+            207,
+            247,
+            169
         ]
     },
     {
