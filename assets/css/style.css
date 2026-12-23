@@ -292,6 +292,13 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 
 /* ---------- Responsivo ---------- */
 @media (max-width: 960px) {
+    .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+    .nav-links {
+        display: none; position: absolute; top: 64px; left: 0; right: 0;
+        flex-direction: column; gap: 0; background: var(--papel); border-bottom: 1.5px solid var(--tinta);
+    }
+    .nav-links.aberto { display: flex; }
+    .nav-links a { display: block; padding: .9rem 1.25rem; }
     .hero-grid { grid-template-columns: 1fr; }
     .hero-desenho { max-width: 460px; }
     .areas-grid { grid-template-columns: repeat(2, 1fr); }
@@ -300,13 +307,6 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
     .carimbo-dados div:nth-child(-n+2) { border-bottom: 1.5px solid var(--tinta); }
 }
 @media (max-width: 760px) {
-    .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
-    .nav-links {
-        display: none; position: absolute; top: 64px; left: 0; right: 0;
-        flex-direction: column; gap: 0; background: var(--papel); border-bottom: 1.5px solid var(--tinta);
-    }
-    .nav-links.aberto { display: flex; }
-    .nav-links a { display: block; padding: .9rem 1.25rem; }
     .area-cabeca { grid-template-columns: 1fr; gap: .8rem; }
     .experiencia, .projetos-grid, .fase-corpo { margin-left: 0; }
     .fase-cabeca { grid-template-columns: 1fr; gap: .6rem; }

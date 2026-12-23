@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapas de Engenharia Mecânica | Luís Silva</title>
+    <meta name="description" content="Mapas visuais de Engenharia Mecânica: uma folha por assunto, com desenho, fórmulas, exemplo resolvido e erros comuns.">
+    <meta name="author" content="Luís Silva">
+    <meta property="og:title" content="Mapas de Engenharia Mecânica | Luís Silva">
+    <meta property="og:description" content="Uma folha por assunto, com desenho, fórmulas, exemplo resolvido e erros comuns.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luisilvak.github.io/portfolio-engenharia/mapas.html">
+    <meta property="og:locale" content="pt_BR">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=6">
+    <link rel="stylesheet" href="assets/css/mapas.css?v=1">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+        <nav class="nav container" aria-label="Menu principal">
+            <a href="index.html" class="marca"><span class="marca-sigla">LS</span> Engenharia</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#metodo">Método</a></li>
+                <li><a href="index.html#areas">Áreas</a></li>
+                <li><a href="mapas.html" class="ativo" aria-current="page">Mapas</a></li>
+                <li><a href="index.html#trajetoria">Trajetória</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li><a href="https://luisilvak.github.io/portfolio_luis-silva/" class="nav-externo" target="_blank" rel="noopener">Portfólio de dados <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="container mapas-pagina">
+        <h1>Mapas de Engenharia Mecânica</h1>
+        <p class="mapas-intro">Uma folha por assunto: desenho, fórmulas, variáveis, passo a passo, exemplo resolvido e erros comuns. São 24 mapas de 23 disciplinas.</p>
+
+        <form class="filtros" role="search" id="filtros">
+            <label class="campo campo-busca">
+                <span>Buscar</span>
+                <input type="search" id="busca" placeholder="Ex.: rolamento, calor, 073" autocomplete="off">
+            </label>
+            <label class="campo">
+                <span>Tema</span>
+                <select id="tema"><option value="">Todos os temas</option></select>
+            </label>
+            <p class="contagem" id="contagem" role="status"></p>
+        </form>
+
+        <ul class="mapas-grid" id="lista"></ul>
+        <div class="projeto-vazio" id="vazio" hidden>
+            <span>Nenhum mapa com esse filtro.</span>
+            <button type="button" class="btn" id="limpar">Limpar filtros</button>
+        </div>
+        <noscript><p class="projeto-vazio">Esta página precisa de JavaScript para mostrar os mapas.</p></noscript>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© <span id="ano"></span> Luís Silva · <a href="index.html">Portfólio de engenharia</a></p>
+            <p>Mapas feitos com apoio de IA, para estudo. Antes de usar em projeto, confira a norma vigente e o catálogo do fabricante.</p>
+        </div>
+    </footer>
+
+    <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+        <header class="visor-topo">
+            <div class="visor-nome">
+                <p><span id="visor-num"></span> · <span id="visor-tema"></span></p>
+                <h2 id="visor-titulo"></h2>
+            </div>
+            <button type="button" class="icone" id="fechar" aria-label="Fechar"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+        </header>
+        <div class="visor-barra">
+            <div class="modos" role="group" aria-label="Modo de leitura">
+                <button type="button" data-modo="partes">Partes</button>
+                <button type="button" data-modo="folha">Folha</button>
+            </div>
+            <div class="zoom" id="zoom" role="group" aria-label="Zoom">
+                <button type="button" class="icone" id="menos" aria-label="Diminuir"><i class="fas fa-minus" aria-hidden="true"></i></button>
+                <output id="nivel">100%</output>
+                <button type="button" class="icone" id="mais" aria-label="Aumentar"><i class="fas fa-plus" aria-hidden="true"></i></button>
+            </div>
+            <div class="passar">
+                <a class="icone" id="pdf" download aria-label="Baixar este mapa em PDF"><i class="fas fa-download" aria-hidden="true"></i><span>PDF</span></a>
+                <button type="button" class="icone" id="anterior" aria-label="Mapa anterior"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+                <button type="button" class="icone" id="proximo" aria-label="Próximo mapa"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+        <div class="visor-area" id="area" tabindex="0" aria-label="Mapa ampliado"></div>
+    </dialog>
+
+    <script type="module" src="assets/js/mapas.js?v=1"></script>
+</body>
+</html>

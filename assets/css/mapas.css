@@ -1,0 +1,90 @@
+/* Galeria de mapas: usa as cores e fontes do style.css do portfólio de engenharia. */
+[hidden] { display: none !important; }
+.mapas-pagina { padding: 3rem 0 4rem; }
+.mapas-pagina h1 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -.01em; text-wrap: balance; }
+.mapas-intro { font-size: 1.12rem; max-width: 46rem; margin: .8rem 0 0; color: var(--tinta-2); }
+
+.filtros { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 2rem 0 1.5rem; }
+.campo { display: grid; gap: .35rem; min-width: 0; flex: 0 1 20rem; }
+.campo-busca { flex: 1 1 18rem; }
+.campo span { font: 600 .85rem var(--mono); }
+.campo input, .campo select {
+    width: 100%; height: 46px; padding: 0 .8rem; font: 400 1rem var(--sans); color: var(--tinta);
+    background: #fff; border: 1.5px solid var(--tinta); border-radius: var(--raio);
+}
+.contagem { margin: 0; height: 46px; display: flex; align-items: center; font: 500 .9rem var(--mono); color: var(--tinta-2); }
+
+.mapas-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1.2rem; }
+.mapa {
+    display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; text-align: left; cursor: pointer;
+    font: inherit; color: var(--tinta); background: var(--papel); border: 1.5px solid var(--tinta); border-radius: var(--raio); overflow: hidden;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.mapa:hover { transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--cor); }
+.mapa img { width: 100%; height: auto; aspect-ratio: 640 / 355; border-bottom: 1.5px solid var(--tinta); }
+.mapa-corpo { display: grid; gap: .4rem; padding: .9rem 1rem 1.1rem; }
+.mapa-faixa { display: flex; align-items: center; gap: .8rem; min-height: 52px; padding: .45rem 1rem; color: #fff; background: var(--cor); }
+.mapa-num { font: 600 1.35rem/1 var(--mono); }
+.mapa-tema { font: 500 .85rem/1.3 var(--sans); }
+.mapa-titulo { font-weight: 700; font-size: 1.1rem; line-height: 1.25; }
+.mapa-resumo { color: var(--tinta-2); font-size: .93rem; line-height: 1.5; }
+
+/* ---------- Visor ---------- */
+html:has(.visor[open]) { overflow: hidden; }
+.visor { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--papel-2); color: var(--tinta); }
+.visor[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr); }
+.visor::backdrop { background: var(--tinta); }
+.visor-topo { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 1rem; background: var(--cor); color: #fff; }
+.visor-nome { min-width: 0; }
+.visor-nome p { margin: 0 0 .15rem; font: 500 .82rem/1.3 var(--mono); }
+.visor-nome h2 { font-size: clamp(1.1rem, 2.5vw, 1.5rem); }
+.visor .icone {
+    flex: none; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+    font-size: 1rem; color: inherit; background: transparent; border: 1.5px solid currentColor; border-radius: var(--raio);
+}
+.visor .icone:disabled { opacity: .35; cursor: default; }
+.visor-topo :focus-visible { outline-color: #fff; }
+.visor-barra { display: flex; align-items: center; gap: .8rem; padding: .6rem 1rem; background: var(--papel); border-bottom: 1.5px solid var(--tinta); }
+.modos { display: flex; border: 1.5px solid var(--tinta); border-radius: var(--raio); overflow: hidden; }
+.modos button { height: 41px; padding: 0 .9rem; font: 500 .88rem var(--mono); white-space: nowrap; color: var(--tinta); background: transparent; border: 0; cursor: pointer; }
+.modos button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
+.modos button:focus-visible { outline-offset: -4px; }
+.zoom { display: flex; align-items: center; gap: .5rem; }
+.zoom output { min-width: 3.4rem; text-align: center; font: 500 .88rem var(--mono); font-variant-numeric: tabular-nums; }
+#pdf { width: auto; padding: 0 .8rem; gap: .5rem; text-decoration: none; font: 500 .88rem var(--mono); }
+.passar { display: flex; gap: .5rem; margin-left: auto; }
+
+.visor-area { overflow: auto; padding: 1rem; overscroll-behavior: contain; }
+.visor-area.modo-folha { display: grid; }
+.visor-area.modo-folha img { max-width: none; height: auto; margin: auto; background: #fff; box-shadow: 0 1px 6px rgba(20, 33, 61, .25); }
+.visor-area.arrasta { cursor: grab; }
+.visor-area.arrastando { cursor: grabbing; user-select: none; }
+
+/* Por partes: cada bloco mostra um recorte da mesma imagem. */
+.partes { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 60rem; margin: 0 auto; }
+.desenho, .parte-ref { grid-column: 1 / -1; }
+@media (min-width: 621px) { .parte:nth-child(2) { grid-row: span 2; } }
+.parte { min-width: 0; background: #fff; border: 1.5px solid var(--tinta); border-radius: var(--raio); overflow: hidden; }
+.parte-rola { overflow-x: auto; }
+.recorte { position: relative; overflow: hidden; margin: 0 auto; max-width: calc(var(--l) * 1.4px); aspect-ratio: var(--l) / var(--a); }
+.recorte img { position: absolute; max-width: none; width: calc(1600 / var(--l) * 100%); left: calc(var(--x) / var(--l) * -100%); top: calc(var(--y) / var(--a) * -100%); }
+.parte-dica { margin: 0; padding: .5rem .8rem; border-top: 1px solid var(--linha); font-size: .9rem; color: var(--tinta-2); }
+.parte-ref { margin: 0; font-size: .93rem; color: var(--tinta-2); }
+
+@media (min-width: 621px) { .parte-dica { display: none; } }
+@media (max-width: 620px) {
+    .mapas-pagina { padding: 2rem 0 3rem; }
+    .campo, .campo-busca { flex: 1 1 100%; }
+    .contagem { height: auto; }
+    .visor-barra { flex-wrap: wrap; padding: .6rem .75rem; }
+    .visor-area { padding: .75rem; }
+    .modos { flex: 1; }
+    .modos button { flex: 1; padding: 0 .4rem; }
+    .zoom { order: 3; flex-basis: 100%; justify-content: center; }
+    #pdf span { display: none; }
+    #pdf { width: 44px; padding: 0; }
+    .modos button { font-size: .8rem; }
+    .desenho .recorte { width: 680px; }
+    .partes { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .mapa { transition: none; } }
