@@ -1751,6 +1751,258 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "126",
+        "titulo": "Sistema, volume de controle e propriedades",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Antes de qualquer conta, desenhe a fronteira: o que está dentro é o sistema, o que cruza é massa, calor ou trabalho.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            257,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "127",
+        "titulo": "Lei zero e temperatura",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Se dois corpos estão em equilíbrio com um terceiro, estão entre si; por isso um termômetro funciona.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            211,
+            230,
+            243,
+            169
+        ]
+    },
+    {
+        "num": "128",
+        "titulo": "Pressão absoluta e manométrica",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Absoluta conta a partir do vácuo perfeito; manométrica conta a partir da atmosfera do lugar.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            250,
+            257,
+            206,
+            189
+        ]
+    },
+    {
+        "num": "129",
+        "titulo": "Mudança de fase da água",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Aquecida a pressão constante, a água esquenta, ferve com temperatura parada e só depois superaquece.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            227,
+            231,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "130",
+        "titulo": "Tabelas de vapor e título",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "O título diz quanto da mistura já é vapor; com ele, qualquer propriedade sai de uma média entre líquido e vapor.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            254,
+            257,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "131",
+        "titulo": "Gás ideal",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Quando as moléculas estão longe umas das outras, pressão, volume e temperatura se ligam por uma equação simples.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            293,
+            231,
+            267,
+            143
+        ]
+    },
+    {
+        "num": "132",
+        "titulo": "Fator de compressibilidade",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Z mede quanto um gás foge do ideal; reduzido pelo ponto crítico, quase todo gás segue a mesma carta.",
+        "ref": "Çengel e Boles, Termodinâmica. Curvas: CoolProp",
+        "alturas": [
+            254,
+            206,
+            278,
+            217
+        ]
+    },
+    {
+        "num": "133",
+        "titulo": "Trabalho de fronteira",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "O gás empurra o pistão; o trabalho é a área sob a curva no diagrama p-V, e muda com o caminho.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            227,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "134",
+        "titulo": "Processos politrópicos",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Uma só equação cobre vários processos: basta mudar o expoente n.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            207,
+            246,
+            193
+        ]
+    },
+    {
+        "num": "135",
+        "titulo": "Primeira lei em sistema fechado",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Energia não some: o que entra como calor ou trabalho fica guardado como energia interna.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            227,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "136",
+        "titulo": "Calores específicos",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Dizem quanta energia 1 kg precisa para subir 1 grau; a pressão constante gasta mais, porque o gás também empurra.",
+        "ref": "Çengel e Boles, Termodinâmica; Van Wylen",
+        "alturas": [
+            254,
+            207,
+            222,
+            190
+        ]
+    },
+    {
+        "num": "137",
+        "titulo": "Primeira lei em volume de controle",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Massa que entra traz energia; em regime permanente, tudo o que entra por segundo sai por segundo.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            251,
+            207,
+            218,
+            169
+        ]
+    },
+    {
+        "num": "138",
+        "titulo": "Bocais e difusores",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "O bocal troca entalpia por velocidade; o difusor faz o contrário e recupera pressão.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            207,
+            182,
+            165
+        ]
+    },
+    {
+        "num": "139",
+        "titulo": "Turbinas e compressores",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "A turbina tira trabalho da queda de entalpia; o compressor gasta trabalho para elevar a pressão.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            254,
+            207,
+            246,
+            193
+        ]
+    },
+    {
+        "num": "140",
+        "titulo": "Válvulas de expansão",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Derrubam a pressão sem fazer trabalho; a entalpia fica igual e parte do líquido vira vapor frio.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            212,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "141",
+        "titulo": "Trocadores de calor na primeira lei",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Dois fluidos trocam calor sem se misturar; o que um perde o outro ganha.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            251,
+            227,
+            265,
+            213
+        ]
+    },
+    {
+        "num": "142",
+        "titulo": "Câmaras de mistura",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Correntes se juntam na mesma pressão; a saída tem a média das entalpias, pesada pelas vazões.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            231,
+            259,
+            189
+        ]
+    },
+    {
+        "num": "143",
+        "titulo": "Segunda lei",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "A primeira lei conta a energia; a segunda diz o sentido: calor desce sozinho e nenhuma máquina converte todo o calor em trabalho.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            207,
+            247,
+            169
+        ]
+    },
+    {
         "num": "144",
         "titulo": "Ciclo de Carnot",
         "tema": "Termodinâmica",
@@ -1762,6 +2014,160 @@ export const MAPAS = [
             231,
             187,
             165
+        ]
+    },
+    {
+        "num": "145",
+        "titulo": "Entropia",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Mede o quanto a energia ficou espalhada; em qualquer processo real, a do universo aumenta.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            272,
+            257,
+            222,
+            189
+        ]
+    },
+    {
+        "num": "146",
+        "titulo": "Diagrama T-s",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "A área sob a curva é o calor trocado em processo reversível; processos ideais viram linhas verticais.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            253,
+            207,
+            206,
+            166
+        ]
+    },
+    {
+        "num": "147",
+        "titulo": "Processos isentrópicos",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Sem troca de calor e sem atrito, a entropia não muda; é o ideal de turbinas, compressores, bocais e bombas.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            207,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "148",
+        "titulo": "Eficiência isentrópica",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Compara a máquina real com a mesma máquina sem perdas, entre as mesmas pressões.",
+        "ref": "Çengel e Boles, Termodinâmica. Dados: CoolProp",
+        "alturas": [
+            250,
+            207,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "149",
+        "titulo": "Exergia",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "É a parte da energia que ainda pode virar trabalho até o sistema empatar com o ambiente.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            254,
+            207,
+            232,
+            166
+        ]
+    },
+    {
+        "num": "150",
+        "titulo": "Destruição de exergia",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Atrito, mistura e calor com grande diferença de temperatura gastam oportunidade de trabalho para sempre.",
+        "ref": "Moran e Shapiro, Princípios de Termodinâmica para Engenharia",
+        "alturas": [
+            254,
+            253,
+            222,
+            217
+        ]
+    },
+    {
+        "num": "151",
+        "titulo": "Misturas de gases",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Cada gás se comporta como se ocupasse o volume sozinho; as pressões parciais se somam.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            253,
+            231,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "152",
+        "titulo": "Psicrometria",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "O ar sempre leva um pouco de vapor de água; umidade relativa diz quão perto esse vapor está da saturação.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            272,
+            207,
+            243,
+            217
+        ]
+    },
+    {
+        "num": "153",
+        "titulo": "Carta psicrométrica",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Um só gráfico reúne temperatura, umidade e entalpia do ar; cada processo de climatização vira uma direção.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            252,
+            207,
+            243,
+            213
+        ]
+    },
+    {
+        "num": "154",
+        "titulo": "Combustão e relação ar-combustível",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "Queimar é balancear átomos; ar de menos deixa CO e fuligem, ar demais esfria a chama.",
+        "ref": "Çengel e Boles, Termodinâmica",
+        "alturas": [
+            286,
+            207,
+            243,
+            169
+        ]
+    },
+    {
+        "num": "155",
+        "titulo": "Temperatura adiabática de chama",
+        "tema": "Termodinâmica",
+        "cor": "#a63a1e",
+        "resumo": "É a temperatura mais alta que a queima alcança se nenhum calor escapar: toda a energia fica nos gases.",
+        "ref": "Turns, Introdução à Combustão; Çengel e Boles, Termodinâmica. Entalpias: NIST",
+        "alturas": [
+            269,
+            207,
+            267,
+            217
         ]
     },
     {
