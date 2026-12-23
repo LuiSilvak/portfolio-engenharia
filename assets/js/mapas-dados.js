@@ -2451,6 +2451,188 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "176",
+        "titulo": "Viscosidade e lei de Newton",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Viscosidade é a resistência do fluido a deslizar em camadas; a tensão cresce com a taxa de deformação.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            290,
+            253,
+            269,
+            213
+        ]
+    },
+    {
+        "num": "177",
+        "titulo": "Pressão hidrostática",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Em fluido parado, a pressão só depende da profundidade, nunca do formato do recipiente.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            253,
+            227,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "178",
+        "titulo": "Manometria",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Um líquido em repouso dentro do tubo pesa a diferença de pressão: basta seguir o caminho somando e subtraindo colunas.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            291,
+            257,
+            242,
+            193
+        ]
+    },
+    {
+        "num": "179",
+        "titulo": "Forças em superfícies submersas",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "A força vale a pressão no centroide vezes a área, mas age abaixo dele, porque embaixo a pressão é maior.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            231,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "180",
+        "titulo": "Empuxo e flutuação",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O líquido empurra para cima com o peso do volume deslocado; se isso empata com o peso do corpo, ele flutua.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            273,
+            207,
+            262,
+            213
+        ]
+    },
+    {
+        "num": "181",
+        "titulo": "Linhas de corrente",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "São tangentes à velocidade em cada ponto; onde se apertam, o fluido acelera.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            210,
+            207,
+            265,
+            213
+        ]
+    },
+    {
+        "num": "182",
+        "titulo": "Conservação de massa",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O que entra menos o que sai é o que acumula; em regime permanente, tudo o que entra sai.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            252,
+            207,
+            256,
+            213
+        ]
+    },
+    {
+        "num": "183",
+        "titulo": "Quantidade de movimento",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Para desviar ou acelerar um jato é preciso força; o jato devolve a mesma força na peça.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            251,
+            282,
+            249,
+            213
+        ]
+    },
+    {
+        "num": "184",
+        "titulo": "Equação de Bernoulli",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Sem atrito, a soma de pressão, velocidade e altura fica igual ao longo de uma linha de corrente.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            253,
+            282,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "185",
+        "titulo": "Equação da energia",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "É Bernoulli com a conta completa: bomba acrescenta, turbina retira e o atrito consome.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            250,
+            278,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "186",
+        "titulo": "Número de Reynolds",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Compara inércia com viscosidade; decide se o escoamento segue em camadas ou se agita em turbilhões.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            253,
+            227,
+            166
+        ]
+    },
+    {
+        "num": "187",
+        "titulo": "Escoamento laminar em tubos",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O perfil é uma parábola exata; a perda de pressão é proporcional à vazão e muito sensível ao diâmetro.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            296,
+            231,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "188",
+        "titulo": "Escoamento turbulento em tubos",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Turbilhões misturam o fluido e achatam o perfil; junto da parede sobra uma subcamada fina onde manda a viscosidade.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            291,
+            207,
+            272,
+            169
+        ]
+    },
+    {
         "num": "189",
         "titulo": "Diagrama de Moody",
         "tema": "Mecânica dos Fluidos",
@@ -2462,6 +2644,230 @@ export const MAPAS = [
             207,
             206,
             213
+        ]
+    },
+    {
+        "num": "190",
+        "titulo": "Perda de carga distribuída",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O atrito com a parede consome energia a cada metro; a pressão cai em linha reta ao longo do tubo.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            206,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "191",
+        "titulo": "Perda de carga localizada",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Cada curva, válvula ou mudança de seção desprende o fluxo da parede e gasta energia em turbilhões.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            254,
+            207,
+            272,
+            217
+        ]
+    },
+    {
+        "num": "192",
+        "titulo": "Tubulações em série e paralelo",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Em série a vazão é a mesma e as perdas somam; em paralelo a perda é a mesma e as vazões somam.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            254,
+            206,
+            298,
+            165
+        ]
+    },
+    {
+        "num": "193",
+        "titulo": "Medidores de vazão",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Estrangular o tubo acelera o fluido e derruba a pressão; a queda medida revela a vazão.",
+        "ref": "ISO 5167; Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            231,
+            273,
+            189
+        ]
+    },
+    {
+        "num": "194",
+        "titulo": "Tubo de Pitot",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Parar o fluido de frente converte velocidade em pressão; a diferença para a pressão lateral dá a velocidade.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            231,
+            207,
+            193
+        ]
+    },
+    {
+        "num": "195",
+        "titulo": "Análise dimensional e teorema Pi",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Agrupar variáveis em números sem unidade reduz ensaios: muitas curvas viram uma só.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            269,
+            253,
+            240,
+            189
+        ]
+    },
+    {
+        "num": "196",
+        "titulo": "Semelhança e modelos",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Um modelo pequeno representa o real se for proporcional na forma e repetir os números adimensionais que mandam.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            254,
+            207,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "197",
+        "titulo": "Camada-limite",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Perto da parede o fluido vai de zero à velocidade livre em uma faixa fina; é ali que nasce o atrito.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            293,
+            206,
+            326,
+            189
+        ]
+    },
+    {
+        "num": "198",
+        "titulo": "Arrasto e sustentação",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O fluido empurra o corpo de frente (arrasto) e de lado (sustentação); a forma decide qual domina.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            291,
+            253,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "199",
+        "titulo": "Equações de Navier-Stokes",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "São a segunda lei de Newton para um pedacinho de fluido: massa vezes aceleração igual a pressão, viscosidade e peso.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            254,
+            231,
+            298,
+            217
+        ]
+    },
+    {
+        "num": "200",
+        "titulo": "Número de Mach e velocidade do som",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "O som é a rapidez com que a pressão avisa o fluido à frente; mais rápido que isso, o aviso vira onda de choque.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            231,
+            222,
+            165
+        ]
+    },
+    {
+        "num": "201",
+        "titulo": "Escoamento em bocais convergentes-divergentes",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Para passar do som, o canal precisa estreitar e depois alargar; na garganta o Mach chega a 1.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            251,
+            257,
+            272,
+            217
+        ]
+    },
+    {
+        "num": "202",
+        "titulo": "Onda de choque normal",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Uma frente finíssima onde o escoamento cai de supersônico para subsônico; pressão salta e energia útil se perde.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            288,
+            257,
+            253,
+            193
+        ]
+    },
+    {
+        "num": "203",
+        "titulo": "Escoamento em canais abertos",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "A gravidade empurra, a parede segura; a superfície livre se ajusta à vazão e à declividade.",
+        "ref": "Fox e McDonald, Introdução à Mecânica dos Fluidos",
+        "alturas": [
+            295,
+            207,
+            249,
+            193
+        ]
+    },
+    {
+        "num": "204",
+        "titulo": "Golpe de aríete",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Fechar a válvula depressa para a coluna de líquido; a energia do movimento vira uma onda de pressão que vai e volta.",
+        "ref": "White, Mecânica dos Fluidos",
+        "alturas": [
+            294,
+            227,
+            239,
+            213
+        ]
+    },
+    {
+        "num": "205",
+        "titulo": "Fluidos não newtonianos",
+        "tema": "Mecânica dos Fluidos",
+        "cor": "#0077a3",
+        "resumo": "Neles a viscosidade muda com o ritmo da deformação; alguns só escoam depois de uma tensão mínima.",
+        "ref": "Chhabra e Richardson, Non-Newtonian Flow; White, Mecânica dos Fluidos",
+        "alturas": [
+            254,
+            206,
+            222,
+            217
         ]
     },
     {
