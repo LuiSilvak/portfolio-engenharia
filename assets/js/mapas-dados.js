@@ -3781,6 +3781,244 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "271",
+        "titulo": "Fator de segurança",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "É a distância entre o que a peça aguenta e o que ela sofre; essa folga cobre o que não se sabe.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            254,
+            278,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "272",
+        "titulo": "Critérios de falha estática",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Transformam um estado de tensão qualquer em um número comparável com o ensaio de tração.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            253,
+            231,
+            289,
+            166
+        ]
+    },
+    {
+        "num": "273",
+        "titulo": "Fadiga e curva S-N",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Carga repetida quebra a peça com tensão bem menor que a de um ensaio estático; a curva diz quantos ciclos ela aguenta.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            290,
+            207,
+            283,
+            189
+        ]
+    },
+    {
+        "num": "274",
+        "titulo": "Limite de fadiga corrigido",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O corpo de prova é polido, pequeno e perfeito; cada diferença da peça real reduz o limite.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            307,
+            278,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "275",
+        "titulo": "Critério de Goodman",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Tensão média de tração rouba capacidade de fadiga; a reta de Goodman divide a região segura da insegura.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            207,
+            278,
+            213
+        ]
+    },
+    {
+        "num": "276",
+        "titulo": "Regra de Miner",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Cada nível de carga gasta uma parte da vida; quando as partes somam 1, a peça chega ao fim.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            207,
+            227,
+            272,
+            189
+        ]
+    },
+    {
+        "num": "277",
+        "titulo": "Projeto de eixos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O eixo gira sob flexão constante: cada fibra alterna tração e compressão, enquanto o torque fica quase parado.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            253,
+            232,
+            213
+        ]
+    },
+    {
+        "num": "278",
+        "titulo": "Rotação crítica de eixos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Quando a rotação coincide com a frequência natural de flexão, qualquer desbalanceamento vira grande vibração.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            290,
+            227,
+            247,
+            213
+        ]
+    },
+    {
+        "num": "279",
+        "titulo": "Chavetas e estrias",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Prendem o cubo ao eixo no giro; a chaveta é a peça barata que deve falhar primeiro.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            293,
+            227,
+            278,
+            189
+        ]
+    },
+    {
+        "num": "280",
+        "titulo": "Ajustes por interferência",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O eixo é um pouco maior que o furo; montado, a pressão de contato transmite torque só por atrito.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            295,
+            282,
+            289,
+            189
+        ]
+    },
+    {
+        "num": "281",
+        "titulo": "Parafusos de fixação",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O parafuso trabalha como mola esticada; o que importa é a força de aperto, e não só o torque na chave.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley; ISO 898-1",
+        "alturas": [
+            294,
+            231,
+            222,
+            169
+        ]
+    },
+    {
+        "num": "282",
+        "titulo": "Pré-carga em juntas",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Bem apertado, o parafuso quase não sente a carga externa: quem alivia são as peças comprimidas.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            253,
+            231,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "283",
+        "titulo": "Juntas parafusadas em cisalhamento",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Carga no plano da chapa: o parafuso pode cortar, a chapa pode esmagar ou rasgar; excentricidade soma torção.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            231,
+            263,
+            214
+        ]
+    },
+    {
+        "num": "284",
+        "titulo": "Parafusos de potência",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Uma rampa enrolada em um cilindro: o giro vira avanço com muita força, e o atrito decide se ele volta sozinho.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            291,
+            227,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "285",
+        "titulo": "Soldas em filete",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O filete é calculado pela garganta, a menor seção; supõe-se que ali só exista cisalhamento.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley; AWS D1.1",
+        "alturas": [
+            294,
+            253,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "286",
+        "titulo": "Molas helicoidais",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Comprimir a mola torce o arame; por isso ela é calculada por cisalhamento, com correção pela curvatura.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            295,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "287",
+        "titulo": "Molas em fadiga",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Mola de válvula vai e volta milhões de vezes sem nunca aliviar toda a carga: há amplitude e média ao mesmo tempo.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            253,
+            207,
+            269,
+            213
+        ]
+    },
+    {
         "num": "288",
         "titulo": "Rolamentos e vida L10",
         "tema": "Elementos de Máquinas",
@@ -3792,6 +4030,244 @@ export const MAPAS = [
             227,
             230,
             213
+        ]
+    },
+    {
+        "num": "289",
+        "titulo": "Seleção de rolamentos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Direção da carga, rotação e desalinhamento escolhem o tipo; vida desejada escolhe o tamanho.",
+        "ref": "Catálogo do fabricante; ISO 281. Barras: comparação qualitativa",
+        "alturas": [
+            294,
+            231,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "290",
+        "titulo": "Mancais de deslizamento",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Girando, o eixo arrasta óleo para uma folga em cunha e sobe nele: não há contato metal com metal.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            295,
+            257,
+            263,
+            217
+        ]
+    },
+    {
+        "num": "291",
+        "titulo": "Engrenagens cilíndricas de dentes retos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Os dentes rolam como dois cilindros que se tocam no círculo primitivo; o módulo define o tamanho de tudo.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            257,
+            263,
+            217
+        ]
+    },
+    {
+        "num": "292",
+        "titulo": "Engrenagens helicoidais",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O dente inclinado entra aos poucos no contato: roda mais silenciosa, mas empurra o eixo de lado.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            253,
+            222,
+            213
+        ]
+    },
+    {
+        "num": "293",
+        "titulo": "Engrenagens cônicas",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Dois cones que rolam um no outro sem escorregar; transmitem entre eixos que se cruzam, quase sempre a 90°.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            207,
+            262,
+            217
+        ]
+    },
+    {
+        "num": "294",
+        "titulo": "Parafuso sem-fim",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Um parafuso move uma coroa: grande redução em pouco espaço, com muito escorregamento e calor.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            291,
+            231,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "295",
+        "titulo": "Resistência de dentes por Lewis",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "O dente é tratado como uma viga engastada com a força na ponta; a raiz é o ponto mais solicitado.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            293,
+            207,
+            222,
+            189
+        ]
+    },
+    {
+        "num": "296",
+        "titulo": "Critérios AGMA",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Duas falhas para vigiar no mesmo dente: quebra na raiz por flexão e crateras na superfície por contato.",
+        "ref": "AGMA 2101; Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            207,
+            267,
+            217
+        ]
+    },
+    {
+        "num": "297",
+        "titulo": "Trens de engrenagens planetários",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Os planetas giram em torno de si e em torno do sol; prender um elemento define a relação.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            293,
+            231,
+            278,
+            189
+        ]
+    },
+    {
+        "num": "298",
+        "titulo": "Correias em V",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "A correia se encunha no canal; a força lateral multiplica o atrito e permite transmitir mais com menos tensão.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            291,
+            282,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "299",
+        "titulo": "Correias planas e sincronizadas",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "A plana transmite por atrito e escorrega um pouco; a sincronizada tem dentes e mantém a relação exata.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            231,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "300",
+        "titulo": "Correntes de rolos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Não escorrega e aguenta ambiente sujo; o preço é a lubrificação e uma leve pulsação de velocidade.",
+        "ref": "ANSI B29.1; Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            291,
+            207,
+            269,
+            217
+        ]
+    },
+    {
+        "num": "301",
+        "titulo": "Embreagens",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Aproximam duas superfícies para igualar rotações aos poucos; o torque vem de atrito, força e raio médio.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            231,
+            286,
+            193
+        ]
+    },
+    {
+        "num": "302",
+        "titulo": "Freios a tambor",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "A sapata encosta no tambor; dependendo do sentido, o próprio atrito ajuda a apertar o freio.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            295,
+            227,
+            266,
+            217
+        ]
+    },
+    {
+        "num": "303",
+        "titulo": "Freios a disco",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Duas pastilhas apertam o disco com a mesma força; esfria bem e não se aperta sozinho, por isso é estável.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            296,
+            231,
+            247,
+            143
+        ]
+    },
+    {
+        "num": "304",
+        "titulo": "Acoplamentos",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Ligam dois eixos e aceitam pequenos erros de alinhamento; o rígido não perdoa, o flexível absorve.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            296,
+            231,
+            260,
+            217
+        ]
+    },
+    {
+        "num": "305",
+        "titulo": "Volantes de inércia",
+        "tema": "Elementos de Máquinas",
+        "cor": "#0b6e5c",
+        "resumo": "Guarda energia quando sobra torque e devolve quando falta; com isso a rotação quase não oscila.",
+        "ref": "Budynas e Nisbett, Elementos de Máquinas de Shigley",
+        "alturas": [
+            294,
+            231,
+            267,
+            193
         ]
     },
     {
