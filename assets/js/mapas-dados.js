@@ -1,6 +1,132 @@
 // Um registro por mapa. Imagens em assets/img/mapas/, PDF em assets/pdf/mapas/. alturas: Variáveis, Como resolver, Exemplo, Erros comuns.
 export const MAPAS = [
     {
+        "num": "001",
+        "titulo": "Equilíbrio de forças",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Resultante nula quer dizer aceleração nula: o ponto fica parado ou segue em linha reta com velocidade constante.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            231,
+            231,
+            209,
+            296
+        ]
+    },
+    {
+        "num": "002",
+        "titulo": "Momento de uma força",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "É a tendência de girar: força vezes a distância perpendicular até a linha dela.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            254,
+            207,
+            198,
+            193
+        ]
+    },
+    {
+        "num": "003",
+        "titulo": "Binários",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Duas forças iguais e contrárias, separadas, só giram: não empurram para lado nenhum.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            210,
+            206,
+            174,
+            193
+        ]
+    },
+    {
+        "num": "004",
+        "titulo": "Sistemas equivalentes de forças",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Dá para levar uma força a outro ponto, desde que se some o binário correspondente.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            211,
+            207,
+            250,
+            169
+        ]
+    },
+    {
+        "num": "005",
+        "titulo": "Diagrama de corpo livre",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Desenhe só a peça, solta do mundo, e troque cada contato pela força que ele faz.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            253,
+            278,
+            209,
+            193
+        ]
+    },
+    {
+        "num": "006",
+        "titulo": "Tipos de apoio e reações",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "O que o apoio impede vira reação: impede andar, vira força; impede girar, vira momento.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            170,
+            257,
+            205,
+            193
+        ]
+    },
+    {
+        "num": "007",
+        "titulo": "Equilíbrio de corpos rígidos no plano",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Três equações: não anda na horizontal, não anda na vertical e não gira.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            170,
+            231,
+            230,
+            189
+        ]
+    },
+    {
+        "num": "008",
+        "titulo": "Equilíbrio no espaço",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "São seis equações, mas quase sempre um bom eixo de momento resolve uma incógnita por vez.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            169,
+            231,
+            209,
+            217
+        ]
+    },
+    {
+        "num": "009",
+        "titulo": "Carga distribuída e resultante",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "A resultante vale a área do desenho da carga e passa pelo centroide dessa área.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            251,
+            207,
+            229,
+            190
+        ]
+    },
+    {
         "num": "010",
         "titulo": "Treliças pelo método dos nós",
         "tema": "Estática",
@@ -12,6 +138,216 @@ export const MAPAS = [
             231,
             254,
             189
+        ]
+    },
+    {
+        "num": "011",
+        "titulo": "Treliças pelo método das seções",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Corte a treliça em duas e equilibre um pedaço: vai direto à barra que interessa.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            211,
+            231,
+            267,
+            169
+        ]
+    },
+    {
+        "num": "012",
+        "titulo": "Barras de força nula",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Algumas barras não levam carga nenhuma naquele caso; achá-las de olho encurta a conta.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            170,
+            207,
+            236,
+            193
+        ]
+    },
+    {
+        "num": "013",
+        "titulo": "Pórticos e máquinas",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Se alguma peça recebe três ou mais forças, não é treliça: desmonte e equilibre peça por peça.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            211,
+            207,
+            250,
+            189
+        ]
+    },
+    {
+        "num": "014",
+        "titulo": "Atrito seco",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "O atrito cresce só o necessário para segurar, até um limite; passou dele, a peça escorrega.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            270,
+            207,
+            234,
+            189
+        ]
+    },
+    {
+        "num": "015",
+        "titulo": "Cunhas",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Um empurrão de lado vira uma força enorme para cima; o atrito cobra caro, mas segura a cunha no lugar.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            254,
+            231,
+            209,
+            189
+        ]
+    },
+    {
+        "num": "016",
+        "titulo": "Parafusos de potência com atrito",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Desenrole a rosca e ela vira uma rampa: apertar é empurrar a carga morro acima.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            254,
+            206,
+            234,
+            193
+        ]
+    },
+    {
+        "num": "017",
+        "titulo": "Atrito em correias",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Cada grau de abraço multiplica a força: duas voltas no poste e uma mão segura um navio.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            253,
+            231,
+            258,
+            143
+        ]
+    },
+    {
+        "num": "018",
+        "titulo": "Atrito em mancais",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "O atrito no eixo cria um torque pequeno, mas que gira o tempo todo: vira calor.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            253,
+            207,
+            225,
+            143
+        ]
+    },
+    {
+        "num": "019",
+        "titulo": "Centroide de área",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "É o ponto de equilíbrio da figura: recortada em papelão, ela para na ponta de um lápis ali.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            251,
+            207,
+            226,
+            213
+        ]
+    },
+    {
+        "num": "020",
+        "titulo": "Centroide por áreas compostas",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Divida a peça em formas conhecidas e tire a média das alturas, pesada pelas áreas; furo entra negativo.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            209,
+            206,
+            187,
+            190
+        ]
+    },
+    {
+        "num": "021",
+        "titulo": "Momento de inércia de área",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Mede o quanto a área está espalhada para longe do eixo; dobrar a altura multiplica por oito.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            253,
+            231,
+            249,
+            193
+        ]
+    },
+    {
+        "num": "022",
+        "titulo": "Teorema dos eixos paralelos",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Para mudar de eixo, some área vezes distância ao quadrado; saindo do centroide, a inércia só aumenta.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            206,
+            207,
+            209,
+            189
+        ]
+    },
+    {
+        "num": "023",
+        "titulo": "Produto de inércia",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Mostra se a seção é torta em relação aos eixos; quando dá zero, os eixos são os principais.",
+        "ref": "Beer e Johnston, Mecânica Vetorial para Engenheiros: Estática",
+        "alturas": [
+            230,
+            206,
+            234,
+            189
+        ]
+    },
+    {
+        "num": "024",
+        "titulo": "Cabos com carga concentrada",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Cabo só puxa: entre duas cargas fica reto e, com cargas verticais, a parte horizontal da tração não muda.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            286,
+            227,
+            209,
+            193
+        ]
+    },
+    {
+        "num": "025",
+        "titulo": "Trabalho virtual",
+        "tema": "Estática",
+        "cor": "#1f4e9e",
+        "resumo": "Imagine um movimento minúsculo: se o mecanismo está em equilíbrio, o trabalho total dele é zero.",
+        "ref": "Hibbeler, Estática",
+        "alturas": [
+            253,
+            230,
+            226,
+            217
         ]
     },
     {
