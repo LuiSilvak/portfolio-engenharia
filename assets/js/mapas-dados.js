@@ -3585,6 +3585,202 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "257",
+        "titulo": "Coeficiente de desempenho",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Quantos quilowatts de frio saem para cada quilowatt pago; passa de 1 porque o calor é só transportado.",
+        "ref": "Stoecker e Saiz Jabardo, Refrigeração Industrial; propriedades: CoolProp",
+        "alturas": [
+            210,
+            207,
+            307,
+            189
+        ]
+    },
+    {
+        "num": "258",
+        "titulo": "Diagrama P-h",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "O mapa do ciclo: calor é distância na horizontal, por isso basta medir com régua.",
+        "ref": "Dossat, Princípios de Refrigeração; propriedades: CoolProp",
+        "alturas": [
+            211,
+            231,
+            289,
+            169
+        ]
+    },
+    {
+        "num": "259",
+        "titulo": "Superaquecimento e sub-resfriamento",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Alguns graus de folga em cada ponta: garantem só vapor no compressor e só líquido na válvula.",
+        "ref": "Dossat, Princípios de Refrigeração; propriedades: CoolProp",
+        "alturas": [
+            246,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "260",
+        "titulo": "Ciclo em cascata",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Para chegar a −40 °C ou menos, um ciclo passa o calor para outro: cada compressor trabalha com folga.",
+        "ref": "Stoecker e Saiz Jabardo, Refrigeração Industrial; propriedades: CoolProp",
+        "alturas": [
+            228,
+            207,
+            289,
+            189
+        ]
+    },
+    {
+        "num": "261",
+        "titulo": "Refrigeração por absorção",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "No lugar do compressor, uma solução que bebe o vapor; quem a faz soltar é calor, até de sobra.",
+        "ref": "Stoecker e Saiz Jabardo, Refrigeração Industrial; Çengel e Boles",
+        "alturas": [
+            270,
+            206,
+            266,
+            193
+        ]
+    },
+    {
+        "num": "262",
+        "titulo": "Bombas de calor",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "É uma geladeira usada pelo lado quente: o calor de graça do ar entra junto com a energia paga.",
+        "ref": "Stoecker e Saiz Jabardo, Refrigeração Industrial",
+        "alturas": [
+            227,
+            207,
+            238,
+            169
+        ]
+    },
+    {
+        "num": "263",
+        "titulo": "Fluidos refrigerantes",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Não existe fluido perfeito: escolhe-se entre pressão, eficiência, segurança e efeito no clima.",
+        "ref": "ASHRAE 34; ISO 817; propriedades: CoolProp",
+        "alturas": [
+            295,
+            206,
+            242,
+            169
+        ]
+    },
+    {
+        "num": "264",
+        "titulo": "Compressores de refrigeração",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Todos fazem a mesma coisa, sugar vapor e entregar mais apertado; o que muda é o tamanho e o jeito.",
+        "ref": "Dossat, Princípios de Refrigeração; Stoecker e Saiz Jabardo, Refrigeração Industrial",
+        "alturas": [
+            266,
+            207,
+            243,
+            193
+        ]
+    },
+    {
+        "num": "265",
+        "titulo": "Dispositivos de expansão",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Um estreitamento: a pressão cai, parte do líquido ferve na hora e o resto esfria.",
+        "ref": "Dossat, Princípios de Refrigeração; propriedades: CoolProp",
+        "alturas": [
+            270,
+            207,
+            246,
+            169
+        ]
+    },
+    {
+        "num": "266",
+        "titulo": "Carga térmica",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Tudo que esquenta a sala precisa ser retirado na mesma velocidade: sol, parede, gente, máquina e ar de fora.",
+        "ref": "Creder, Instalações de Ar Condicionado; NBR 16401-1; propriedades: CoolProp",
+        "alturas": [
+            254,
+            207,
+            243,
+            193
+        ]
+    },
+    {
+        "num": "267",
+        "titulo": "Processos psicrométricos em climatização",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "O ar mistura, esfria e seca na serpentina e volta para a sala: cada etapa é um risco na carta.",
+        "ref": "Creder, Instalações de Ar Condicionado; propriedades: CoolProp",
+        "alturas": [
+            254,
+            231,
+            219,
+            143
+        ]
+    },
+    {
+        "num": "268",
+        "titulo": "Dimensionamento de dutos",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Ar rápido faz duto pequeno, barulho e conta de luz; devagar faz duto enorme: escolhe-se o meio.",
+        "ref": "Creder, Instalações de Ar Condicionado; SMACNA; NBR 16401-1",
+        "alturas": [
+            254,
+            253,
+            269,
+            165
+        ]
+    },
+    {
+        "num": "269",
+        "titulo": "Água gelada e chillers",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Uma central esfria água e a água leva o frio: bombas movem a água gelada e a de condensação; o compressor move o fluido refrigerante.",
+        "ref": "Creder, Instalações de Ar Condicionado; ASHRAE Handbook; propriedades: CoolProp",
+        "alturas": [
+            275,
+            233,
+            278,
+            214
+        ]
+    },
+    {
+        "num": "270",
+        "titulo": "Ventilação industrial",
+        "tema": "Refrigeração e Climatização",
+        "cor": "#1779b8",
+        "resumo": "Pegue a poeira onde ela nasce: captar perto gasta muito menos ar do que renovar o galpão.",
+        "ref": "Macintyre, Ventilação Industrial; ACGIH, Industrial Ventilation",
+        "alturas": [
+            295,
+            207,
+            273,
+            169
+        ]
+    },
+    {
         "num": "288",
         "titulo": "Rolamentos e vida L10",
         "tema": "Elementos de Máquinas",
