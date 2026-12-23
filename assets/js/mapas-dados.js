@@ -4271,6 +4271,20 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "306",
+        "titulo": "Graus de liberdade e critério de Gruebler",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Conte as peças e as juntas: o resultado diz quantos motores o mecanismo precisa.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            212,
+            207,
+            182,
+            165
+        ]
+    },
+    {
         "num": "307",
         "titulo": "Mecanismo de quatro barras",
         "tema": "Mecanismos",
@@ -4282,6 +4296,188 @@ export const MAPAS = [
             207,
             232,
             193
+        ]
+    },
+    {
+        "num": "308",
+        "titulo": "Condição de Grashof",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Some a menor e a maior barra: se não passar da soma das outras duas, alguém dá a volta inteira.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            171,
+            207,
+            220,
+            217
+        ]
+    },
+    {
+        "num": "309",
+        "titulo": "Biela-manivela",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Transforma giro em vai e vem, ou o contrário: está em todo motor e compressor de pistão.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            251,
+            207,
+            223,
+            169
+        ]
+    },
+    {
+        "num": "310",
+        "titulo": "Retorno rápido",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Avança devagar cortando e volta depressa vazio: a máquina rende mais com o mesmo motor.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            294,
+            207,
+            266,
+            193
+        ]
+    },
+    {
+        "num": "311",
+        "titulo": "Análise de posição",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Trate cada barra como um vetor: a soma dá uma volta e fecha; duas equações, dois ângulos.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            253,
+            206,
+            222,
+            189
+        ]
+    },
+    {
+        "num": "312",
+        "titulo": "Análise de velocidade",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Derive a malha uma vez: com a posição conhecida, as velocidades saem de duas equações simples.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            228,
+            207,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "313",
+        "titulo": "Análise de aceleração",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Aceleração vira força e vibração: é ela que quebra pino e limita a rotação da máquina.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            227,
+            207,
+            226,
+            190
+        ]
+    },
+    {
+        "num": "314",
+        "titulo": "Ângulo de transmissão",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "É o ângulo entre a acopladora e a barra de saída: perto de 90° empurra bem; perto de zero, trava.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            211,
+            207,
+            253,
+            193
+        ]
+    },
+    {
+        "num": "315",
+        "titulo": "Cames e seguidores",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Uma roda torta de propósito: o contorno manda no movimento do seguidor, sem eletrônica.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            295,
+            207,
+            289,
+            189
+        ]
+    },
+    {
+        "num": "316",
+        "titulo": "Diagramas de cames",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Desenhe primeiro o movimento e suas derivadas; degrau na aceleração é martelada na máquina.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            253,
+            206,
+            249,
+            193
+        ]
+    },
+    {
+        "num": "317",
+        "titulo": "Trens de engrenagens simples e compostos",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Multiplique as motoras em cima e as movidas embaixo; engrenagem do meio só muda o sentido.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            228,
+            231,
+            200,
+            169
+        ]
+    },
+    {
+        "num": "318",
+        "titulo": "Síntese de mecanismos",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "É a análise de trás para a frente: diga o movimento que quer e ache as barras.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            246,
+            207,
+            247,
+            213
+        ]
+    },
+    {
+        "num": "319",
+        "titulo": "Forças de inércia em mecanismos",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Peça que acelera empurra a máquina ao contrário; em alta rotação, isso passa da força útil.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            252,
+            231,
+            247,
+            165
+        ]
+    },
+    {
+        "num": "320",
+        "titulo": "Balanceamento de motores",
+        "tema": "Mecanismos",
+        "cor": "#4f6b12",
+        "resumo": "Cilindros em posições certas anulam as forças uns dos outros; o que sobra decide se o motor treme.",
+        "ref": "Norton, Cinemática e Dinâmica dos Mecanismos",
+        "alturas": [
+            253,
+            231,
+            222,
+            189
         ]
     },
     {
