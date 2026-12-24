@@ -5811,6 +5811,48 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "416",
+        "titulo": "Tipos de manutenção",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Consertar, trocar no prazo, vigiar ou eliminar a causa: cada máquina merece uma, não todas.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; NBR 5462",
+        "alturas": [
+            295,
+            207,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "417",
+        "titulo": "MTBF, MTTR e disponibilidade",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Quanto tempo ela anda até falhar e quanto demora para voltar: os dois juntos dizem quanto se pode contar com ela.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; NBR 5462",
+        "alturas": [
+            208,
+            207,
+            273,
+            169
+        ]
+    },
+    {
+        "num": "418",
+        "titulo": "Curva da banheira",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "No começo falha por defeito de fábrica, no meio por acaso, no fim por velhice: cada fase pede um remédio.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; Nowlan e Heap, Reliability-Centered Maintenance",
+        "alturas": [
+            254,
+            207,
+            247,
+            217
+        ]
+    },
+    {
         "num": "419",
         "titulo": "Distribuição de Weibull",
         "tema": "Manutenção e Confiabilidade",
@@ -5822,6 +5864,230 @@ export const MAPAS = [
             207,
             206,
             143
+        ]
+    },
+    {
+        "num": "420",
+        "titulo": "Confiabilidade em série e paralelo",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Em série, todos precisam funcionar; em paralelo, basta um: a corrente e o cinto de reserva.",
+        "ref": "Billinton e Allan, Reliability Evaluation of Engineering Systems",
+        "alturas": [
+            169,
+            230,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "421",
+        "titulo": "FMEA",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Antes de quebrar, pergunte de que jeito pode quebrar, o que acontece e o que se faz já: em uma tabela.",
+        "ref": "AIAG-VDA FMEA Handbook; NBR IEC 60812; Palady",
+        "alturas": [
+            294,
+            207,
+            260,
+            169
+        ]
+    },
+    {
+        "num": "422",
+        "titulo": "Árvore de falhas",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Começa no desastre e desce perguntando “como?”: portas E e OU ligam as causas até as peças.",
+        "ref": "Billinton e Allan, Reliability Evaluation of Engineering Systems; NUREG-0492; NBR IEC 61025",
+        "alturas": [
+            170,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "423",
+        "titulo": "Manutenção centrada em confiabilidade",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Não se cuida da máquina, cuida-se da função: sete perguntas decidem se a tarefa vale a pena.",
+        "ref": "Moubray, RCM II; SAE JA1011; Kardec e Nascif, Manutenção: Função Estratégica",
+        "alturas": [
+            207,
+            207,
+            206,
+            222
+        ]
+    },
+    {
+        "num": "424",
+        "titulo": "TPM e OEE",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Um número mostra quanto da máquina vira peça boa; o TPM é o operador e a manutenção cuidando dela juntos.",
+        "ref": "Nakajima, Introdução ao TPM; Kardec e Nascif, Manutenção: Função Estratégica",
+        "alturas": [
+            211,
+            207,
+            278,
+            143
+        ]
+    },
+    {
+        "num": "425",
+        "titulo": "Análise de causa raiz",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "A peça quebrou, mas por quê? Pare só quando a causa for algo que você consegue mudar no sistema.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; Affonso, Equipamentos Mecânicos: Análise de Falhas",
+        "alturas": [
+            172,
+            207,
+            238,
+            140
+        ]
+    },
+    {
+        "num": "426",
+        "titulo": "Líquido penetrante",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Um líquido colorido entra na trinca, a superfície é limpa e um pó branco o puxa de volta: a trinca aparece.",
+        "ref": "Andreucci, apostilas ABENDI; ASME Seção V, Art. 6; NBR NM 334",
+        "alturas": [
+            212,
+            207,
+            198,
+            166
+        ]
+    },
+    {
+        "num": "427",
+        "titulo": "Partículas magnéticas",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "O campo magnético vaza onde há trinca e o pó de ferro corre para lá; só vale para o que ímã gruda.",
+        "ref": "Andreucci, apostilas ABENDI; ASME Seção V, Art. 7; ASTM E709",
+        "alturas": [
+            211,
+            207,
+            216,
+            189
+        ]
+    },
+    {
+        "num": "428",
+        "titulo": "Ultrassom",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Como o eco de um grito: o som bate no fundo ou na falha e volta; o tempo diz a distância.",
+        "ref": "Andreucci, apostilas ABENDI; ASME Seção V, Art. 4 e 5; NBR 15824",
+        "alturas": [
+            254,
+            207,
+            283,
+            169
+        ]
+    },
+    {
+        "num": "429",
+        "titulo": "Radiografia industrial",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "A falha deixa passar mais radiação e queima o filme: aparece escura; o risco é invisível e exige isolar a área.",
+        "ref": "Andreucci, apostilas ABENDI; ASME Seção V, Art. 2; CNEN NN 6.04 e ANSN 3.01 (confira a edição",
+        "alturas": [
+            330,
+            330,
+            330,
+            330
+        ]
+    },
+    {
+        "num": "430",
+        "titulo": "Termografia",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "A câmera vê calor, não temperatura: metal brilhante engana, e é a comparação que revela o defeito.",
+        "ref": "NBR 15572; NBR 15866; Kardec e Nascif, Manutenção: Função Estratégica",
+        "alturas": [
+            227,
+            207,
+            246,
+            189
+        ]
+    },
+    {
+        "num": "431",
+        "titulo": "Análise de óleo",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "O óleo passa por tudo e carrega a notícia: metal de desgaste, sujeira, água e a própria saúde.",
+        "ref": "Carreteiro e Belmiro, Lubrificantes e Lubrificação Industrial; ISO 4406",
+        "alturas": [
+            227,
+            207,
+            259,
+            143
+        ]
+    },
+    {
+        "num": "432",
+        "titulo": "Lubrificação e curva de Stribeck",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Parado, metal encosta em metal; girando, o óleo se enfia por baixo e levanta o eixo.",
+        "ref": "Carreteiro e Belmiro; Stachowiak e Batchelor, Engineering Tribology",
+        "alturas": [
+            314,
+            207,
+            273,
+            169
+        ]
+    },
+    {
+        "num": "433",
+        "titulo": "Mecanismos de desgaste",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Riscar, soldar e arrancar, cansar ou enferrujar esfregando: a marca na peça diz qual foi.",
+        "ref": "Hutchings, Tribology; Stachowiak e Batchelor",
+        "alturas": [
+            254,
+            207,
+            202,
+            143
+        ]
+    },
+    {
+        "num": "434",
+        "titulo": "Alinhamento de eixos",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "Dois eixos precisam formar uma linha só, com a máquina quente; a luva flexível não conserta, só esconde.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; API RP 686",
+        "alturas": [
+            253,
+            207,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "435",
+        "titulo": "Planejamento e curva PF",
+        "tema": "Manutenção e Confiabilidade",
+        "cor": "#1c6b45",
+        "resumo": "A falha avisa: entre o primeiro sinal e a quebra há um prazo, e o plano tem de caber dentro dele.",
+        "ref": "Kardec e Nascif, Manutenção: Função Estratégica; Moubray, RCM II",
+        "alturas": [
+            249,
+            207,
+            282,
+            190
         ]
     },
     {
