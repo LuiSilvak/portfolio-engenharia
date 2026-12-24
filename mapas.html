@@ -18,7 +18,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css?v=6">
-    <link rel="stylesheet" href="assets/css/mapas.css?v=2">
+    <link rel="stylesheet" href="assets/css/mapas.css?v=3">
 </head>
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -42,7 +42,7 @@
 
     <main id="conteudo" class="container mapas-pagina">
         <h1>Mapas de Engenharia Mecânica</h1>
-        <p class="mapas-intro">Uma folha por assunto: desenho, fórmulas, variáveis, passo a passo, exemplo resolvido e erros comuns. São 500 mapas de 23 disciplinas: Estática, Dinâmica, Resistência dos Materiais, Ciência dos Materiais, Tratamentos Térmicos, Termodinâmica, Máquinas Térmicas, Mecânica dos Fluidos, Máquinas de Fluxo, Transferência de Calor, Refrigeração e Climatização, Elementos de Máquinas, Mecanismos, Vibrações, Processos de Fabricação, Soldagem, Metrologia e Desenho Técnico, Tubulações e Vasos de Pressão, Manutenção e Confiabilidade, Corrosão e Mecânica da Fratura, Sistemas Hidráulicos e Pneumáticos, Controle, Instrumentação e Eletricidade e Projeto, Cálculo e Gestão.</p>
+        <p class="mapas-intro">Uma folha por assunto: desenho, fórmulas, variáveis, passo a passo, exemplo resolvido e erros comuns. São 500 mapas de 23 disciplinas: escolha uma em Tema ou busque pelo assunto.</p>
 
         <form class="filtros" role="search" id="filtros">
             <label class="campo campo-busca">
@@ -62,6 +62,13 @@
             <span>Nenhum mapa com esse filtro.</span>
             <button type="button" class="btn" id="limpar">Limpar filtros</button>
         </div>
+        <section class="colabore" aria-labelledby="colabore-titulo">
+            <div>
+                <h2 id="colabore-titulo">Achou um erro ou quer complementar?</h2>
+                <p>Escreva para <a href="mailto:tec.eng.python@gmail.com">tec.eng.python@gmail.com</a>. Se puder, diga o número do mapa e a fonte.</p>
+            </div>
+            <button type="button" class="btn btn-primario" id="colaborar"><i class="fas fa-envelope" aria-hidden="true"></i> Escrever mensagem</button>
+        </section>
         <noscript><p class="projeto-vazio">Esta página precisa de JavaScript para mostrar os mapas.</p></noscript>
     </main>
 
@@ -91,7 +98,8 @@
                 <button type="button" class="icone" id="mais" aria-label="Aumentar"><i class="fas fa-plus" aria-hidden="true"></i></button>
             </div>
             <div class="passar">
-                <a class="icone" id="pdf" download aria-label="Baixar este mapa em PDF"><i class="fas fa-download" aria-hidden="true"></i><span>PDF</span></a>
+                <button type="button" class="icone com-texto" id="avisar" aria-label="Avisar erro ou complementar este mapa"><i class="fas fa-envelope" aria-hidden="true"></i><span>Avisar erro</span></button>
+                <a class="icone com-texto" id="pdf" download aria-label="Baixar este mapa em PDF"><i class="fas fa-download" aria-hidden="true"></i><span>PDF</span></a>
                 <button type="button" class="icone" id="anterior" aria-label="Mapa anterior"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
                 <button type="button" class="icone" id="proximo" aria-label="Próximo mapa"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
             </div>
@@ -99,6 +107,29 @@
         <div class="visor-area" id="area" tabindex="0" aria-label="Mapa ampliado"></div>
     </dialog>
 
-    <script type="module" src="assets/js/mapas.js?v=25"></script>
+    <dialog class="aviso" id="aviso" aria-labelledby="aviso-titulo">
+        <form id="aviso-form">
+            <h2 id="aviso-titulo">Avisar erro ou complementar</h2>
+            <p class="aviso-mapa" id="aviso-mapa"></p>
+            <label class="campo">
+                <span>Tipo</span>
+                <select id="aviso-tipo"><option>Erro</option><option>Complemento</option><option>Dúvida</option></select>
+            </label>
+            <label class="campo">
+                <span>Mensagem</span>
+                <textarea id="aviso-texto" rows="5" maxlength="1000" required placeholder="O que está errado ou faltando? Se souber, cite a norma, o livro ou o catálogo."></textarea>
+            </label>
+            <p class="aviso-nota">A mensagem abre pronta no seu e-mail, para tec.eng.python@gmail.com. Só é enviada quando você clicar em enviar lá.</p>
+            <div class="aviso-botoes">
+                <button type="submit" class="btn btn-primario" value="email">Abrir no e-mail</button>
+                <button type="submit" class="btn" value="gmail">Abrir no Gmail</button>
+                <button type="submit" class="btn" value="copiar">Copiar mensagem</button>
+                <button type="button" class="btn" id="aviso-fechar">Cancelar</button>
+            </div>
+            <p class="aviso-estado" id="aviso-estado" role="status"></p>
+        </form>
+    </dialog>
+
+    <script type="module" src="assets/js/mapas.js?v=26"></script>
 </body>
 </html>

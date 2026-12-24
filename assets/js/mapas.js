@@ -1,4 +1,4 @@
-// Galeria de mapas: busca, filtro por tema, páginas e visor com dois modos de leitura.
+// Galeria de mapas: busca, filtro por tema, páginas, visor e aviso por e-mail com dois modos de leitura.
 import { MAPAS } from './mapas-dados.js?v=24';
 import { iniciarMenu } from './comum.js?v=1';
 
@@ -246,6 +246,45 @@ document.getElementById('ano').textContent = new Date().getFullYear();
         if (e.key === '-' && modo === 'folha') zoom(-0.5);
     });
     addEventListener('resize', ajustar);
+
+    // ---------- Aviso por e-mail ----------
+    // O site não envia nada: monta a mensagem e abre no e-mail de quem escreve.
+    const EMAIL = 'tec.eng.python@gmail.com';
+    const aviso = $('aviso');
+    let sobre = null;
+
+    function avisar(m) {
+        if (sobre !== m) $('aviso-texto').value = '';
+        sobre = m;
+        $('aviso-mapa').textContent = m ? `Mapa ${m.num} · ${m.titulo}` : 'Sobre os mapas em geral';
+        $('aviso-estado').textContent = '';
+        aviso.showModal();
+        $('aviso-texto').focus();
+    }
+
+    $('avisar').addEventListener('click', () => avisar(atual));
+    $('colaborar').addEventListener('click', () => avisar(null));
+    $('aviso-fechar').addEventListener('click', () => aviso.close());
+    $('aviso-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const nome = sobre ? `Mapa ${sobre.num}: ${sobre.titulo}` : 'Mapas de Engenharia Mecânica';
+        const assunto = `[${$('aviso-tipo').value}] ${nome}`;
+        const linhas = [$('aviso-texto').value.trim()];
+        if (sobre) linhas.push('', `Mapa: ${location.origin}${location.pathname}#mapa-${sobre.num}`);
+        const corpo = linhas.join('\r\n'), c = encodeURIComponent, como = e.submitter?.value;
+        if (como === 'copiar') {
+            try {
+                await navigator.clipboard.writeText(`Para: ${EMAIL}\r\nAssunto: ${assunto}\r\n\r\n${corpo}`);
+                $('aviso-estado').textContent = 'Mensagem copiada. Cole no seu e-mail.';
+            } catch {
+                $('aviso-estado').textContent = `Não deu para copiar. Escreva para ${EMAIL}.`;
+            }
+            return;
+        }
+        if (como === 'gmail') open(`https://mail.google.com/mail/?view=cm&fs=1&to=${c(EMAIL)}&su=${c(assunto)}&body=${c(corpo)}`, '_blank', 'noopener');
+        else location.href = `mailto:${EMAIL}?subject=${c(assunto)}&body=${c(corpo)}`;
+        $('aviso-estado').textContent = 'Não abriu? Use Copiar mensagem e cole no seu e-mail.';
+    });
 
     lerEndereco();
     const pedido = MAPAS.find((m) => location.hash === `#mapa-${m.num}`);

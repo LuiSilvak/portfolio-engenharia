@@ -2,7 +2,7 @@
 [hidden] { display: none !important; }
 .mapas-pagina { padding: 3rem 0 4rem; }
 .mapas-pagina h1 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -.01em; text-wrap: balance; }
-.mapas-intro { font-size: 1.12rem; max-width: 46rem; margin: .8rem 0 0; color: var(--tinta-2); }
+.mapas-intro { font-size: 1.12rem; margin: .8rem 0 0; color: var(--tinta-2); }
 
 .filtros { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 2rem 0 1.5rem; }
 .campo { display: grid; gap: .35rem; min-width: 0; flex: 0 1 20rem; }
@@ -41,6 +41,31 @@ a.pagina:hover { background: var(--papel-2); }
 span.pagina { opacity: .35; }
 .pagina-salto { font: 500 .95rem var(--mono); color: var(--tinta-2); }
 
+/* ---------- Aviso por e-mail ---------- */
+.colabore {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem;
+    margin-top: 3rem; padding: 1.4rem 1.6rem; background: #fff; border: 1.5px solid var(--tinta); border-radius: var(--raio);
+}
+.colabore h2 { font-size: 1.3rem; }
+.colabore p { margin: .4rem 0 0; color: var(--tinta-2); overflow-wrap: anywhere; }
+.aviso {
+    width: min(38rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 1.4rem; overflow: auto;
+    color: var(--tinta); background: var(--papel); border: 1.5px solid var(--tinta); border-radius: var(--raio);
+}
+.aviso::backdrop { background: rgba(20, 33, 61, .6); }
+.aviso form { display: grid; gap: 1rem; }
+.aviso h2 { font-size: 1.3rem; }
+.aviso p { margin: 0; }
+.aviso-mapa { font: 600 .95rem var(--mono); }
+.aviso textarea {
+    width: 100%; padding: .7rem .8rem; font: 400 1rem/1.5 var(--sans); color: var(--tinta); resize: vertical;
+    background: #fff; border: 1.5px solid var(--tinta); border-radius: var(--raio);
+}
+.aviso-nota, .aviso-estado { font-size: .93rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.aviso-estado:empty { display: none; }
+button.btn { cursor: pointer; }
+.aviso-botoes { display: flex; flex-wrap: wrap; gap: .6rem; }
+
 /* ---------- Visor ---------- */
 html:has(.visor[open]) { overflow: hidden; }
 .visor { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--papel-2); color: var(--tinta); }
@@ -63,7 +88,7 @@ html:has(.visor[open]) { overflow: hidden; }
 .modos button:focus-visible { outline-offset: -4px; }
 .zoom { display: flex; align-items: center; gap: .5rem; }
 .zoom output { min-width: 3.4rem; text-align: center; font: 500 .88rem var(--mono); font-variant-numeric: tabular-nums; }
-#pdf { width: auto; padding: 0 .8rem; gap: .5rem; text-decoration: none; font: 500 .88rem var(--mono); }
+.visor .com-texto { width: auto; padding: 0 .8rem; gap: .5rem; text-decoration: none; font: 500 .88rem var(--mono); }
 .passar { display: flex; gap: .5rem; margin-left: auto; }
 
 .visor-area { overflow: auto; padding: 1rem; overscroll-behavior: contain; }
@@ -95,8 +120,8 @@ html:has(.visor[open]) { overflow: hidden; }
     .modos { flex: 1; }
     .modos button { flex: 1; padding: 0 .4rem; }
     .zoom { order: 3; flex-basis: 100%; justify-content: center; }
-    #pdf span { display: none; }
-    #pdf { width: 44px; padding: 0; }
+    .com-texto span { display: none; }
+    .visor .com-texto { width: 44px; padding: 0; }
     .modos button { font-size: .8rem; }
     .desenho .recorte { width: 680px; }
     .partes { grid-template-columns: minmax(0, 1fr); }
