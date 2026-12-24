@@ -1,6 +1,34 @@
 // Galeria de mapas: busca, filtro por tema, páginas, visor e aviso por e-mail com dois modos de leitura.
-import { MAPAS } from './mapas-dados.js?v=25';
+// Serve às duas coleções. A página escolhe a sua em <body data-colecao="...">.
 import { iniciarMenu } from './comum.js?v=1';
+
+// Partes: em cada coleção todas as folhas têm o mesmo leiaute. Medidas na escala 1600 × 1131: x, y, largura, altura.
+const COLECOES = {
+    mapas: {
+        dados: './mapas-dados.js?v=25', pasta: 'mapas', nome: 'Mapas de Engenharia Mecânica', mapa: 'Mapa',
+        partes: [
+            ['Desenho', 34, 127, 1110, 616],
+            ['Fórmulas', 1160, 120, 425, 632],
+            ['Variáveis', 24, 755, 384, 330],
+            ['Como resolver', 414, 755, 386, 330],
+            ['Exemplo', 803, 755, 392, 330],
+            ['Erros comuns', 1198, 755, 384, 330]
+        ]
+    },
+    projetos: {
+        dados: './projetos-mecanicos-dados.js?v=1', pasta: 'projetos-mecanicos', nome: 'Mapas de Projetos Mecânicos', mapa: 'Projetos Mecânicos, mapa',
+        partes: [
+            ['Desenho', 26, 106, 1180, 534],
+            ['Fórmulas', 1212, 106, 364, 538],
+            ['Aplicação e variáveis', 22, 652, 342, 440],
+            ['Procedimento', 374, 652, 290, 440],
+            ['Exemplo', 674, 652, 498, 440],
+            ['Critérios e erros', 1183, 652, 394, 440]
+        ]
+    }
+};
+const COLECAO = COLECOES[document.body.dataset.colecao] || COLECOES.mapas;
+const { MAPAS } = await import(COLECAO.dados);
 
 iniciarMenu();
 document.getElementById('ano').textContent = new Date().getFullYear();
@@ -10,16 +38,6 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     const lista = $('lista'), busca = $('busca'), tema = $('tema'), visor = $('visor'), area = $('area');
     const estreito = matchMedia('(max-width: 620px)');
 
-    // Todas as folhas têm o mesmo leiaute. Medidas na escala 1600 × 1131: x, y, largura, altura.
-    const PARTES = [
-        ['Desenho', 34, 127, 1110, 616],
-        ['Fórmulas', 1160, 120, 425, 632],
-        ['Variáveis', 24, 755, 384, 330],
-        ['Como resolver', 414, 755, 386, 330],
-        ['Exemplo', 803, 755, 392, 330],
-        ['Erros comuns', 1198, 755, 384, 330]
-    ];
-
     const simples = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const el = (tag, classe, texto) => {
         const e = document.createElement(tag);
@@ -27,7 +45,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
         if (texto) e.textContent = texto;
         return e;
     };
-    const imagem = (m) => `assets/img/mapas/${m.num}.webp`;
+    const imagem = (m) => `assets/img/${COLECAO.pasta}/${m.num}.webp`;
 
     const POR_PAGINA = 24; // fecha linhas inteiras com 2, 3 ou 4 colunas
     let visiveis = MAPAS, pagina = 1, atual = null, modo = 'folha', nivel = 1;
@@ -41,7 +59,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
         b.type = 'button';
         b.style.setProperty('--cor', m.cor);
         const img = el('img');
-        Object.assign(img, { alt: '', loading: 'lazy', width: 640, height: 355, src: `assets/img/mapas/${m.num}-mini.webp` });
+        Object.assign(img, { alt: '', loading: 'lazy', width: 640, height: 355, src: `assets/img/${COLECAO.pasta}/${m.num}-mini.webp` });
         const faixa = el('span', 'mapa-faixa');
         faixa.append(el('span', 'mapa-num', m.num), el('span', 'mapa-tema', m.tema));
         corpo.append(el('span', 'mapa-titulo', m.titulo), el('span', 'mapa-resumo', m.resumo));
@@ -137,8 +155,8 @@ document.getElementById('ano').textContent = new Date().getFullYear();
         $('visor-num').textContent = m.num;
         $('visor-tema').textContent = m.tema;
         $('visor-titulo').textContent = m.titulo;
-        $('pdf').href = `assets/pdf/mapas/${m.num}.pdf`;
-        $('pdf').download = `Mapa ${m.num} - ${m.titulo}.pdf`;
+        $('pdf').href = `assets/pdf/${COLECAO.pasta}/${m.num}.pdf`;
+        $('pdf').download = `${COLECAO.mapa} ${m.num} - ${m.titulo}.pdf`;
         const i = visiveis.indexOf(m);
         $('anterior').disabled = i <= 0;
         $('proximo').disabled = i < 0 || i >= visiveis.length - 1;
@@ -163,7 +181,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
             ajustar();
         } else {
             const caixa = el('div', 'partes');
-            for (const [i, [nome, x, y, l, max]] of PARTES.entries()) {
+            for (const [i, [nome, x, y, l, max]] of COLECAO.partes.entries()) {
                 const a = i < 2 ? max : atual.alturas[i - 2]; // sem o espaço vazio do fim
                 const parte = el('section', 'parte' + (nome === 'Desenho' ? ' desenho' : '')), rola = el('div', 'parte-rola'), r = el('div', 'recorte'), img = el('img');
                 parte.setAttribute('aria-label', nome);
@@ -256,7 +274,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     function avisar(m) {
         if (sobre !== m) $('aviso-texto').value = '';
         sobre = m;
-        $('aviso-mapa').textContent = m ? `Mapa ${m.num} · ${m.titulo}` : 'Sobre os mapas em geral';
+        $('aviso-mapa').textContent = m ? `${COLECAO.mapa} ${m.num} · ${m.titulo}` : 'Sobre os mapas em geral';
         $('aviso-estado').textContent = '';
         aviso.showModal();
         $('aviso-texto').focus();
@@ -267,7 +285,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     $('aviso-fechar').addEventListener('click', () => aviso.close());
     $('aviso-form').addEventListener('submit', async (e) => {
         e.preventDefault();
-        const nome = sobre ? `Mapa ${sobre.num}: ${sobre.titulo}` : 'Mapas de Engenharia Mecânica';
+        const nome = sobre ? `${COLECAO.mapa} ${sobre.num}: ${sobre.titulo}` : COLECAO.nome;
         const assunto = `[${$('aviso-tipo').value}] ${nome}`;
         const linhas = [$('aviso-texto').value.trim()];
         if (sobre) linhas.push('', `Mapa: ${location.origin}${location.pathname}#mapa-${sobre.num}`);

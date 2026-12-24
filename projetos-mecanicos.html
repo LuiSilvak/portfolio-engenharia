@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapas de Projetos Mecânicos | Luís Silva</title>
+    <meta name="description" content="120 mapas visuais de Projetos Mecânicos, dos requisitos ao projeto completo: desenho, fórmulas, procedimento e exemplo resolvido.">
+    <meta name="author" content="Luís Silva">
+    <meta property="og:title" content="Mapas de Projetos Mecânicos | Luís Silva">
+    <meta property="og:description" content="Dos requisitos ao projeto completo, em 12 módulos: desenho, fórmulas, procedimento e exemplo resolvido.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luisilvak.github.io/portfolio-engenharia/projetos-mecanicos.html">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://luisilvak.github.io/portfolio-engenharia/assets/img/compartilhar-projetos.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="120 mapas de Projetos Mecânicos">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://luisilvak.github.io/portfolio-engenharia/projetos-mecanicos.html">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=8">
+    <link rel="stylesheet" href="assets/css/mapas.css?v=4">
+</head>
+<body data-colecao="projetos">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+        <nav class="nav container" aria-label="Menu principal">
+            <a href="index.html" class="marca"><span class="marca-sigla">LS</span> Engenharia</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#metodo">Método</a></li>
+                <li><a href="index.html#areas">Áreas</a></li>
+                <li><a href="mapas.html" class="ativo" aria-current="page">Mapas</a></li>
+                <li><a href="index.html#trajetoria">Trajetória</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li><a href="https://luisilvak.github.io/portfolio_luis-silva/" class="nav-externo" target="_blank" rel="noopener">Portfólio de dados <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="container mapas-pagina">
+        <h1>Mapas de Projetos Mecânicos</h1>
+        <p class="mapas-intro">Do levantamento de requisitos ao projeto completo, em 12 módulos de 10 mapas. Cada folha traz desenho, fórmulas, procedimento, exemplo resolvido, critérios de escolha e erros comuns. As máquinas são fictícias.</p>
+        <nav class="colecoes" aria-label="Coleções de mapas">
+            <a href="mapas.html">500 de Engenharia Mecânica</a>
+            <a href="projetos-mecanicos.html" aria-current="page">120 de Projetos Mecânicos</a>
+        </nav>
+
+        <form class="filtros" role="search" id="filtros">
+            <label class="campo campo-busca">
+                <span>Buscar</span>
+                <input type="search" id="busca" placeholder="Ex.: eixo, solda, NR-12, 112" autocomplete="off">
+            </label>
+            <label class="campo">
+                <span>Módulo</span>
+                <select id="tema"><option value="">Todos os módulos</option></select>
+            </label>
+            <p class="contagem" id="contagem" role="status"></p>
+        </form>
+
+        <ul class="mapas-grid" id="lista" tabindex="-1" aria-label="Mapas"></ul>
+        <nav class="paginas" id="paginas" aria-label="Páginas da galeria" hidden></nav>
+        <div class="projeto-vazio" id="vazio" hidden>
+            <span>Nenhum mapa com esse filtro.</span>
+            <button type="button" class="btn" id="limpar">Limpar filtros</button>
+        </div>
+        <section class="colabore" aria-labelledby="colabore-titulo">
+            <div>
+                <h2 id="colabore-titulo">Achou um erro ou quer complementar?</h2>
+                <p>Escreva para <a href="mailto:tec.eng.python@gmail.com">tec.eng.python@gmail.com</a>. Se puder, diga o número do mapa e a fonte.</p>
+            </div>
+            <button type="button" class="btn btn-primario" id="colaborar"><i class="fas fa-envelope" aria-hidden="true"></i> Escrever mensagem</button>
+        </section>
+        <noscript><p class="projeto-vazio">Esta página precisa de JavaScript para mostrar os mapas.</p></noscript>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© <span id="ano"></span> Luís Silva · <a href="index.html">Portfólio de engenharia</a></p>
+            <p>Mapas feitos com apoio de IA, para estudo, com máquinas fictícias. Antes de usar em projeto, confira a norma vigente e o catálogo do fabricante.</p>
+        </div>
+    </footer>
+
+    <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+        <header class="visor-topo">
+            <div class="visor-nome">
+                <p><span id="visor-num"></span> · <span id="visor-tema"></span></p>
+                <h2 id="visor-titulo"></h2>
+            </div>
+            <button type="button" class="icone" id="fechar" aria-label="Fechar"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+        </header>
+        <div class="visor-barra">
+            <div class="modos" role="group" aria-label="Modo de leitura">
+                <button type="button" data-modo="partes">Partes</button>
+                <button type="button" data-modo="folha">Folha</button>
+            </div>
+            <div class="zoom" id="zoom" role="group" aria-label="Zoom">
+                <button type="button" class="icone" id="menos" aria-label="Diminuir"><i class="fas fa-minus" aria-hidden="true"></i></button>
+                <output id="nivel">100%</output>
+                <button type="button" class="icone" id="mais" aria-label="Aumentar"><i class="fas fa-plus" aria-hidden="true"></i></button>
+            </div>
+            <div class="passar">
+                <button type="button" class="icone com-texto" id="avisar" aria-label="Avisar erro ou complementar este mapa"><i class="fas fa-envelope" aria-hidden="true"></i><span>Avisar erro</span></button>
+                <a class="icone com-texto" id="pdf" download aria-label="Baixar este mapa em PDF"><i class="fas fa-download" aria-hidden="true"></i><span>PDF</span></a>
+                <button type="button" class="icone" id="anterior" aria-label="Mapa anterior"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+                <button type="button" class="icone" id="proximo" aria-label="Próximo mapa"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+        <div class="visor-area" id="area" tabindex="0" aria-label="Mapa ampliado"></div>
+    </dialog>
+
+    <dialog class="aviso" id="aviso" aria-labelledby="aviso-titulo">
+        <form id="aviso-form">
+            <h2 id="aviso-titulo">Avisar erro ou complementar</h2>
+            <p class="aviso-mapa" id="aviso-mapa"></p>
+            <label class="campo">
+                <span>Tipo</span>
+                <select id="aviso-tipo"><option>Erro</option><option>Complemento</option><option>Dúvida</option></select>
+            </label>
+            <label class="campo">
+                <span>Mensagem</span>
+                <textarea id="aviso-texto" rows="5" maxlength="1000" required placeholder="O que está errado ou faltando? Se souber, cite a norma, o livro ou o catálogo."></textarea>
+            </label>
+            <p class="aviso-nota">A mensagem abre pronta no seu e-mail, para tec.eng.python@gmail.com. Só é enviada quando você clicar em enviar lá.</p>
+            <div class="aviso-botoes">
+                <button type="submit" class="btn btn-primario" value="email">Abrir no e-mail</button>
+                <button type="submit" class="btn" value="gmail">Abrir no Gmail</button>
+                <button type="submit" class="btn" value="copiar">Copiar mensagem</button>
+                <button type="button" class="btn" id="aviso-fechar">Cancelar</button>
+            </div>
+            <p class="aviso-estado" id="aviso-estado" role="status"></p>
+        </form>
+    </dialog>
+
+    <script type="module" src="assets/js/mapas.js?v=28"></script>
+</body>
+</html>

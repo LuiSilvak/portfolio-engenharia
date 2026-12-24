@@ -159,6 +159,8 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .mapa-amostra-faixa strong { font: 600 1.2rem/1 var(--mono); }
 .mapa-amostra img { width: 100%; height: auto; border-bottom: 1.5px solid var(--tinta); }
 .mapa-amostra-titulo { padding: .8rem 1rem 1rem; font-weight: 700; line-height: 1.3; }
+.mapas-segunda { margin-top: 3.5rem; margin-bottom: 1.8rem; }
+.mapas-segunda h3 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); }
 
 /* Áreas (visão geral) */
 .areas-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
