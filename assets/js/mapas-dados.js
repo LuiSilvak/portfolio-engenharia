@@ -4761,6 +4761,272 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "341",
+        "titulo": "Fundição em areia",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Um modelo deixa o buraco na areia, o metal enche o buraco, e o molde é quebrado para tirar a peça.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            253,
+            206,
+            272,
+            165
+        ]
+    },
+    {
+        "num": "342",
+        "titulo": "Fundição sob pressão",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Metal líquido é injetado em um molde de aço em milésimos de segundo: peça fina, lisa e em série.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            270,
+            207,
+            243,
+            169
+        ]
+    },
+    {
+        "num": "343",
+        "titulo": "Solidificação e massalotes",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "O metal encolhe quando endurece; o massalote é um reservatório que endurece por último e completa o que falta.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            266,
+            206,
+            239,
+            193
+        ]
+    },
+    {
+        "num": "344",
+        "titulo": "Laminação",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Dois rolos espremem a chapa: ela fica mais fina, mais comprida e, a frio, mais forte.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            293,
+            207,
+            247,
+            143
+        ]
+    },
+    {
+        "num": "345",
+        "titulo": "Forjamento",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Martelar ou prensar metal quente em matriz: as fibras acompanham a forma e a peça fica muito resistente.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            272,
+            206,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "346",
+        "titulo": "Extrusão",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Empurrar metal por um furo com a forma desejada, como pasta de dente: sai um perfil contínuo.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            207,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "347",
+        "titulo": "Trefilação",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Puxar o arame por um furo menor: afina e fica forte; mas se puxar demais, ele arrebenta na saída.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            269,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "348",
+        "titulo": "Estampagem e corte",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "O punção rasga a chapa contra a matriz; a folga entre os dois decide a borda e a vida da ferramenta.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            253,
+            207,
+            247,
+            217
+        ]
+    },
+    {
+        "num": "349",
+        "titulo": "Dobramento",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Fora estica, dentro comprime; ao soltar, a chapa volta um pouco: por isso se dobra além do ângulo.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            249,
+            207,
+            263,
+            189
+        ]
+    },
+    {
+        "num": "350",
+        "titulo": "Embutimento",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Um disco vira copo: a aba encolhe e quer enrugar, a parede estica e quer rasgar.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            269,
+            207,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "351",
+        "titulo": "Mecânica da formação do cavaco",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "A ferramenta não corta como faca: ela empurra até o metal escorregar em um plano fino e virar cavaco.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            254,
+            227,
+            269,
+            193
+        ]
+    },
+    {
+        "num": "352",
+        "titulo": "Forças e potência de corte",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Pressão específica do material vezes a área do cavaco dá a força; com a velocidade, dá a potência do motor.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura; Diniz et al., Tecnologia da Usinagem dos Materiais",
+        "alturas": [
+            328,
+            227,
+            270,
+            193
+        ]
+    },
+    {
+        "num": "353",
+        "titulo": "Vida da ferramenta e Taylor",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Pequeno aumento de velocidade derruba muito a vida: é a velocidade, não o avanço, que mais gasta a aresta.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura; ISO 3685",
+        "alturas": [
+            270,
+            206,
+            245,
+            169
+        ]
+    },
+    {
+        "num": "354",
+        "titulo": "Materiais de ferramenta",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Toda ferramenta é um acordo entre dureza a quente e tenacidade: quem corta mais rápido quebra mais fácil.",
+        "ref": "Diniz et al., Tecnologia da Usinagem dos Materiais; ISO 513",
+        "alturas": [
+            249,
+            207,
+            266,
+            165
+        ]
+    },
+    {
+        "num": "355",
+        "titulo": "Torneamento",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "A peça gira e a ferramenta anda: avanço e raio da ponta decidem o acabamento.",
+        "ref": "Diniz et al., Tecnologia da Usinagem dos Materiais",
+        "alturas": [
+            253,
+            231,
+            311,
+            190
+        ]
+    },
+    {
+        "num": "356",
+        "titulo": "Fresamento",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "A ferramenta gira com vários dentes e a peça anda: cada dente tira uma vírgula de metal.",
+        "ref": "Diniz et al., Tecnologia da Usinagem dos Materiais",
+        "alturas": [
+            294,
+            231,
+            263,
+            166
+        ]
+    },
+    {
+        "num": "357",
+        "titulo": "Furação",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Dois gumes tiram cavaco lá no fundo; o difícil é fazer o cavaco subir e o óleo descer.",
+        "ref": "Diniz et al., Tecnologia da Usinagem dos Materiais",
+        "alturas": [
+            253,
+            207,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "358",
+        "titulo": "Retificação",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Milhares de grãos duros raspam micrômetros de cada vez: dá medida fina e brilho, mas esquenta muito.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            313,
+            231,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "359",
+        "titulo": "Eletroerosão",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Faíscas derretem pontinhos do metal dentro de um líquido: corta aço temperado sem encostar.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            253,
+            257,
+            285,
+            190
+        ]
+    },
+    {
         "num": "360",
         "titulo": "Usinagem CNC e código G",
         "tema": "Processos de Fabricação",
@@ -4772,6 +5038,76 @@ export const MAPAS = [
             207,
             233,
             246
+        ]
+    },
+    {
+        "num": "361",
+        "titulo": "Metalurgia do pó",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Pó metálico é prensado e aquecido sem derreter: sai peça quase pronta, com poros que guardam óleo.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            211,
+            230,
+            267,
+            143
+        ]
+    },
+    {
+        "num": "362",
+        "titulo": "Injeção de plásticos",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Plástico derretido enche um molde frio; a maior parte da espera é esfriar.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura",
+        "alturas": [
+            286,
+            207,
+            266,
+            166
+        ]
+    },
+    {
+        "num": "363",
+        "titulo": "Manufatura aditiva",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "A peça nasce em fatias, sem molde nem ferramenta: a forma pode ser qualquer uma, mas a velocidade é baixa.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura; ISO/ASTM 52900",
+        "alturas": [
+            253,
+            229,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "364",
+        "titulo": "Tempos e custos de usinagem",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Rápido demais gasta ferramenta, devagar demais gasta máquina: existe uma velocidade mais barata.",
+        "ref": "Groover, Fundamentos da Moderna Manufatura; Diniz et al., Tecnologia da Usinagem dos Materiais",
+        "alturas": [
+            270,
+            206,
+            263,
+            213
+        ]
+    },
+    {
+        "num": "365",
+        "titulo": "Dispositivos de fixação",
+        "tema": "Processos de Fabricação",
+        "cor": "#7a5200",
+        "resumo": "Seis pontos bem colocados tiram todos os movimentos; depois é só apertar contra eles.",
+        "ref": "Groover; Black e Kohser, DeGarmo Materials and Processes in Manufacturing",
+        "alturas": [
+            270,
+            253,
+            227,
+            193
         ]
     },
     {
