@@ -4481,6 +4481,90 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "321",
+        "titulo": "Movimento harmônico",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "O vai e vem mais simples: a sombra de um ponto que gira; velocidade e aceleração vêm adiantadas.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            230,
+            225,
+            169
+        ]
+    },
+    {
+        "num": "322",
+        "titulo": "Rigidez equivalente",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Troque o conjunto de molas, vigas e eixos por uma mola só que ceda igual.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            231,
+            206,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "323",
+        "titulo": "Vibração livre não amortecida",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Puxou, soltou: o sistema escolhe sozinho a frequência, e ela só depende da rigidez e da massa.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            211,
+            207,
+            207,
+            190
+        ]
+    },
+    {
+        "num": "324",
+        "titulo": "Vibração livre amortecida",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Solto fora do equilíbrio, o sistema oscila e perde energia no amortecedor; medir dois picos já revela o amortecimento.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            294,
+            282,
+            286,
+            242
+        ]
+    },
+    {
+        "num": "325",
+        "titulo": "Regimes de amortecimento",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Pouco amortecimento oscila, demais arrasta; no meio está o retorno mais rápido sem passar do ponto.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            207,
+            225,
+            169
+        ]
+    },
+    {
+        "num": "326",
+        "titulo": "Vibração forçada harmônica",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Força que repete manda no ritmo: depois do começo, tudo vibra na frequência dela, com atraso.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            231,
+            245,
+            217
+        ]
+    },
+    {
         "num": "327",
         "titulo": "Ressonância",
         "tema": "Vibrações",
@@ -4492,6 +4576,188 @@ export const MAPAS = [
             207,
             219,
             193
+        ]
+    },
+    {
+        "num": "328",
+        "titulo": "Transmissibilidade e isolamento",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Apoio macio deixa a vibração na máquina e longe do piso, mas só acima de 1,41 vez a frequência natural.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            249,
+            207,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "329",
+        "titulo": "Desbalanceamento rotativo",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Massa fora do centro puxa para fora a cada volta; a força cresce com o quadrado da rotação.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            231,
+            285,
+            165
+        ]
+    },
+    {
+        "num": "330",
+        "titulo": "Excitação pela base",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Quem treme é o chão; a suspensão decide quanto desse tremor chega em cima.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            250,
+            207,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "331",
+        "titulo": "Resposta ao impulso",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Uma pancada curta dá velocidade à massa na hora; o resto é vibração livre.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            231,
+            285,
+            169
+        ]
+    },
+    {
+        "num": "332",
+        "titulo": "Dois graus de liberdade",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Duas massas ligadas têm duas frequências naturais, e cada uma com o seu jeito de balançar.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            228,
+            206,
+            222,
+            217
+        ]
+    },
+    {
+        "num": "333",
+        "titulo": "Modos de vibrar",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Cada frequência natural tem um desenho próprio, com pontos que não se mexem: os nós.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            211,
+            207,
+            222,
+            166
+        ]
+    },
+    {
+        "num": "334",
+        "titulo": "Absorvedor dinâmico",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Pendure um pequeno sistema afinado na frequência do problema: ele treme no lugar da máquina.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            270,
+            206,
+            266,
+            169
+        ]
+    },
+    {
+        "num": "335",
+        "titulo": "Vibração torcional",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "O eixo também é mola: volantes em cada ponta torcem um contra o outro sem que nada trema por fora.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            249,
+            207,
+            273,
+            193
+        ]
+    },
+    {
+        "num": "336",
+        "titulo": "Vibração de vigas",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "A viga é mola e massa ao mesmo tempo; o apoio muda a frequência tanto quanto o material.",
+        "ref": "Rao, Vibrações Mecânicas",
+        "alturas": [
+            253,
+            206,
+            273,
+            193
+        ]
+    },
+    {
+        "num": "337",
+        "titulo": "Análise de espectro FFT",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Separa a bagunça do sinal em frequências: cada peça da máquina assina na sua.",
+        "ref": "Rao, Vibrações Mecânicas; ISO 13373",
+        "alturas": [
+            227,
+            227,
+            327,
+            250
+        ]
+    },
+    {
+        "num": "338",
+        "titulo": "Balanceamento de rotores",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "Achar o ponto pesado e compensar do lado oposto, até sobrar menos do que a norma aceita.",
+        "ref": "ISO 21940-11; Rao, Vibrações Mecânicas",
+        "alturas": [
+            294,
+            206,
+            262,
+            143
+        ]
+    },
+    {
+        "num": "339",
+        "titulo": "Severidade de vibração",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "A norma compara a velocidade RMS medida no mancal com quatro zonas, conforme o porte e o apoio.",
+        "ref": "ISO 20816-3:2026 (limites da ed. 2022 a conferir); ISO 10816-7",
+        "alturas": [
+            211,
+            207,
+            270,
+            165
+        ]
+    },
+    {
+        "num": "340",
+        "titulo": "Diagnóstico de falhas por vibração",
+        "tema": "Vibrações",
+        "cor": "#6a2c91",
+        "resumo": "A frequência diz o defeito, a direção confirma e a fase separa os parecidos.",
+        "ref": "ISO 13373; Rao, Vibrações Mecânicas",
+        "alturas": [
+            249,
+            227,
+            246,
+            143
         ]
     },
     {
