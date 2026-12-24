@@ -5480,7 +5480,7 @@ export const MAPAS = [
         "tema": "Metrologia e Desenho Técnico",
         "cor": "#2f5570",
         "resumo": "Cota é instrução de fabricação: cada medida uma vez, a partir de onde se apoia, sem fazer conta na oficina.",
-        "ref": "NBR 17068; ISO 2768-1",
+        "ref": "NBR 17068; ISO 2768:2026",
         "alturas": [
             212,
             207,

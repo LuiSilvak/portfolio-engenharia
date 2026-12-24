@@ -1,5 +1,5 @@
 // Galeria de mapas: busca, filtro por tema, páginas, visor e aviso por e-mail com dois modos de leitura.
-import { MAPAS } from './mapas-dados.js?v=24';
+import { MAPAS } from './mapas-dados.js?v=25';
 import { iniciarMenu } from './comum.js?v=1';
 
 iniciarMenu();
