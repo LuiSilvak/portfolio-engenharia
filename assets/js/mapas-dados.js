@@ -5335,6 +5335,202 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "382",
+        "titulo": "Micrômetro",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Uma volta do parafuso anda meio milímetro; dividindo a volta em 50, cada traço vale um centésimo.",
+        "ref": "NBR NM ISO 3611; Agostinho, Rodrigues e Lirani, Tolerâncias, Ajustes, Desvios e Análise de Dimensões",
+        "alturas": [
+            211,
+            207,
+            247,
+            143
+        ]
+    },
+    {
+        "num": "383",
+        "titulo": "Relógio comparador",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Não diz o tamanho, diz a diferença: um centésimo na haste vira um grande giro no ponteiro.",
+        "ref": "NBR NM ISO 463; Agostinho, Rodrigues e Lirani, Tolerâncias, Ajustes, Desvios e Análise de Dimensões",
+        "alturas": [
+            251,
+            206,
+            246,
+            169
+        ]
+    },
+    {
+        "num": "384",
+        "titulo": "Incerteza de medição",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Toda medida tem uma faixa de dúvida; sem dizer a faixa, o número está incompleto.",
+        "ref": "INMETRO, GUM; Albertazzi e Sousa, Fundamentos de Metrologia",
+        "alturas": [
+            249,
+            206,
+            269,
+            166
+        ]
+    },
+    {
+        "num": "385",
+        "titulo": "Tolerâncias dimensionais ISO",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "A letra diz onde fica a faixa, o número diz a largura dela: 50 H7 já contém os dois limites.",
+        "ref": "NBR ISO 286-1; Agostinho, Rodrigues e Lirani, Tolerâncias, Ajustes, Desvios e Análise de Dimensões",
+        "alturas": [
+            270,
+            207,
+            220,
+            189
+        ]
+    },
+    {
+        "num": "386",
+        "titulo": "Sistema de ajustes furo-base e eixo-base",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Escolha um lado fixo e mexa só no outro: quase sempre o furo H fica fixo, porque eixo é mais fácil de ajustar.",
+        "ref": "NBR ISO 286-2; Agostinho, Rodrigues e Lirani, Tolerâncias, Ajustes, Desvios e Análise de",
+        "alturas": [
+            330,
+            330,
+            330,
+            330
+        ]
+    },
+    {
+        "num": "387",
+        "titulo": "Tolerâncias geométricas",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "A medida pode estar certa e a peça torta: aqui se controla forma, direção e lugar.",
+        "ref": "NBR ISO 1101; ASME Y14.5",
+        "alturas": [
+            227,
+            230,
+            269,
+            169
+        ]
+    },
+    {
+        "num": "388",
+        "titulo": "Referências e datums",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Antes de medir, decide-se onde a peça encosta: a ordem das referências muda o resultado.",
+        "ref": "NBR ISO 5459; ASME Y14.5",
+        "alturas": [
+            249,
+            207,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "389",
+        "titulo": "Rugosidade superficial",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Toda superfície é uma serra vista de perto: Ra é a altura média, Rz mostra os extremos.",
+        "ref": "ISO 21920-1 e 21920-2 (substituem ISO 1302 e ISO 4287)",
+        "alturas": [
+            211,
+            231,
+            182,
+            165
+        ]
+    },
+    {
+        "num": "390",
+        "titulo": "Projeções ortogonais",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Olha-se a peça de frente, de cima e de lado, sempre em ângulo reto; as vistas se alinham.",
+        "ref": "NBR 17006; NBR 16861; ISO 128; ISO 5456-2",
+        "alturas": [
+            83,
+            206,
+            259,
+            143
+        ]
+    },
+    {
+        "num": "391",
+        "titulo": "Cortes e seções",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Finge-se serrar a peça para mostrar o interior sem um emaranhado de linhas tracejadas.",
+        "ref": "NBR 17067; ISO 128",
+        "alturas": [
+            252,
+            207,
+            222,
+            169
+        ]
+    },
+    {
+        "num": "392",
+        "titulo": "Cotagem",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Cota é instrução de fabricação: cada medida uma vez, a partir de onde se apoia, sem fazer conta na oficina.",
+        "ref": "NBR 17068; ISO 2768-1",
+        "alturas": [
+            212,
+            207,
+            222,
+            143
+        ]
+    },
+    {
+        "num": "393",
+        "titulo": "Representação de roscas",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Ninguém desenha os filetes: linha grossa para o que se toca, fina para o fundo do filete.",
+        "ref": "NBR ISO 6410-1; NBR ISO 261",
+        "alturas": [
+            253,
+            227,
+            222,
+            169
+        ]
+    },
+    {
+        "num": "394",
+        "titulo": "Desenho de conjunto",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Mostra as peças montadas e numeradas: serve para montar e entender, não para fabricar cada uma.",
+        "ref": "NBR 16752; ISO 128",
+        "alturas": [
+            207,
+            231,
+            222,
+            143
+        ]
+    },
+    {
+        "num": "395",
+        "titulo": "Vistas isométricas",
+        "tema": "Metrologia e Desenho Técnico",
+        "cor": "#2f5570",
+        "resumo": "Três eixos a 120° mostram a peça de uma vez; mede-se só ao longo deles.",
+        "ref": "NBR ISO 5456-3; Telles, Tubulações Industriais",
+        "alturas": [
+            212,
+            207,
+            245,
+            165
+        ]
+    },
+    {
         "num": "400",
         "titulo": "Válvulas de bloqueio",
         "tema": "Tubulações e Vasos de Pressão",
