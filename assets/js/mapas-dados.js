@@ -6511,6 +6511,104 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "466",
+        "titulo": "Malha aberta e malha fechada",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Aberta: faz e torce para dar certo. Fechada: mede o resultado e corrige até acertar.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Nise, Engenharia de Sistemas de Controle",
+        "alturas": [
+            253,
+            206,
+            283,
+            200
+        ]
+    },
+    {
+        "num": "467",
+        "titulo": "Função de transferência",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Resume a máquina em uma fração: entra um sinal, sai outro; as raízes de baixo dizem como ela se comporta.",
+        "ref": "Ogata, Engenharia de Controle Moderno",
+        "alturas": [
+            210,
+            207,
+            285,
+            169
+        ]
+    },
+    {
+        "num": "468",
+        "titulo": "Diagrama de blocos",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Cada caixa multiplica, cada bolinha soma; três regras bastam para reduzir tudo a uma caixa só.",
+        "ref": "Nise, Engenharia de Sistemas de Controle; Ogata, Engenharia de Controle Moderno",
+        "alturas": [
+            210,
+            206,
+            303,
+            165
+        ]
+    },
+    {
+        "num": "469",
+        "titulo": "Sistemas de primeira ordem",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Correm depressa no começo e chegam devagar: em uma constante de tempo fazem 63% do caminho.",
+        "ref": "Ogata, Engenharia de Controle Moderno",
+        "alturas": [
+            228,
+            231,
+            247,
+            169
+        ]
+    },
+    {
+        "num": "470",
+        "titulo": "Sistemas de segunda ordem",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Têm massa e mola: podem passar do ponto e balançar; o amortecimento decide quanto.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Nise, Engenharia de Sistemas de Controle",
+        "alturas": [
+            214,
+            207,
+            256,
+            217
+        ]
+    },
+    {
+        "num": "471",
+        "titulo": "Critério de Routh-Hurwitz",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Diz se o sistema é estável sem achar raiz nenhuma: monte a tabela e conte trocas de sinal.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Nise, Engenharia de Sistemas de Controle",
+        "alturas": [
+            186,
+            207,
+            239,
+            169
+        ]
+    },
+    {
+        "num": "472",
+        "titulo": "Lugar das raízes",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "O mapa de por onde os polos andam quando se aumenta o ganho: mostra até onde dá para girar o botão.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Nise, Engenharia de Sistemas de Controle",
+        "alturas": [
+            211,
+            207,
+            239,
+            169
+        ]
+    },
+    {
         "num": "473",
         "titulo": "Diagrama de Bode",
         "tema": "Controle, Instrumentação e Eletricidade",
@@ -6525,6 +6623,76 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "474",
+        "titulo": "Controlador PID",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Olha o erro de agora, o que se acumulou e para onde ele vai; soma os três e mexe na válvula.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Campos e Teixeira, Controles Típicos",
+        "alturas": [
+            253,
+            207,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "475",
+        "titulo": "Sintonia de Ziegler-Nichols",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Receita para começar: observe a reação do processo, ponha na tabela e depois acerte à mão.",
+        "ref": "Ogata, Engenharia de Controle Moderno; Ziegler e Nichols, 1942",
+        "alturas": [
+            254,
+            207,
+            243,
+            189
+        ]
+    },
+    {
+        "num": "476",
+        "titulo": "Sensores de temperatura",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Um muda de resistência, outro gera milivolts, outro enxerga o calor: cada um erra de um jeito.",
+        "ref": "Bega (org.), Instrumentação Industrial; NBR 13774; IEC 60584",
+        "alturas": [
+            211,
+            207,
+            267,
+            169
+        ]
+    },
+    {
+        "num": "477",
+        "titulo": "Sensores de pressão e vazão",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Pressão entorta uma membrana, vazão deixa rastro: queda, redemoinho, atraso do som ou tensão.",
+        "ref": "Bega (org.), Instrumentação Industrial; ISO 5167",
+        "alturas": [
+            269,
+            206,
+            285,
+            143
+        ]
+    },
+    {
+        "num": "478",
+        "titulo": "Extensômetros e ponte de Wheatstone",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Um fio colado estica junto com a peça e muda de resistência; a ponte transforma milésimos em sinal.",
+        "ref": "Beckwith, Marangoni e Lienhard, Mechanical Measurements; Andolfato, Camacho e Brito",
+        "alturas": [
+            253,
+            206,
+            243,
+            193
+        ]
+    },
+    {
         "num": "479",
         "titulo": "Lógica ladder e CLP",
         "tema": "Controle, Instrumentação e Eletricidade",
@@ -6536,6 +6704,90 @@ export const MAPAS = [
             207,
             249,
             213
+        ]
+    },
+    {
+        "num": "480",
+        "titulo": "Circuitos trifásicos",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Três ondas atrasadas de um terço de volta: potência constante, menos cobre e campo que gira sozinho.",
+        "ref": "Creder, Instalações Elétricas; WEG, Guia de Especificação de Motores Elétricos",
+        "alturas": [
+            212,
+            207,
+            286,
+            189
+        ]
+    },
+    {
+        "num": "481",
+        "titulo": "Fator de potência",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "A corrente que só vai e volta não faz trabalho, mas ocupa cabo e paga multa; o capacitor a fornece no local.",
+        "ref": "Creder, Instalações Elétricas; ANEEL REN 1000/2021",
+        "alturas": [
+            212,
+            207,
+            245,
+            193
+        ]
+    },
+    {
+        "num": "482",
+        "titulo": "Motor de indução",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "O campo gira e arrasta o rotor, que nunca o alcança: essa diferença, o escorregamento, é o que faz força.",
+        "ref": "WEG, Guia de Especificação de Motores Elétricos; NBR 17094-1",
+        "alturas": [
+            254,
+            207,
+            285,
+            193
+        ]
+    },
+    {
+        "num": "483",
+        "titulo": "Partida de motores",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Sair do zero puxa sete vezes a corrente; o jeito de partir troca corrente por torque.",
+        "ref": "WEG, Guia de Especificação de Motores Elétricos; Creder",
+        "alturas": [
+            254,
+            207,
+            282,
+            217
+        ]
+    },
+    {
+        "num": "484",
+        "titulo": "Inversor de frequência",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Muda a frequência e a tensão juntas: o motor gira na velocidade que a carga precisa, partindo macio.",
+        "ref": "WEG, Guia de Especificação de Motores Elétricos; Franchi, Inversores de Frequência",
+        "alturas": [
+            254,
+            207,
+            253,
+            217
+        ]
+    },
+    {
+        "num": "485",
+        "titulo": "Seleção de motor para uma carga",
+        "tema": "Controle, Instrumentação e Eletricidade",
+        "cor": "#4a3a9c",
+        "resumo": "Comece pela carga, não pelo catálogo: força, velocidade, partida e regime; só depois se escolhe o motor.",
+        "ref": "WEG, Guia de Especificação de Motores Elétricos; NBR 17094-1",
+        "alturas": [
+            254,
+            207,
+            327,
+            169
         ]
     },
     {
