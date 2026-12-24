@@ -5111,6 +5111,174 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "366",
+        "titulo": "Classificação dos processos de soldagem",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Ou se derrete e solidifica junto, ou se aperta até os átomos se encontrarem.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; Groover",
+        "alturas": [
+            253,
+            207,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "367",
+        "titulo": "Eletrodo revestido",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O revestimento queima, faz gás, protege e vira escória; simples, barato e vai a qualquer lugar.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS A5.1",
+        "alturas": [
+            254,
+            207,
+            266,
+            143
+        ]
+    },
+    {
+        "num": "368",
+        "titulo": "TIG",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O tungstênio só faz o arco, não derrete; o soldador põe o metal com a outra mão: solda limpa e lenta.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS C5.5",
+        "alturas": [
+            253,
+            231,
+            298,
+            143
+        ]
+    },
+    {
+        "num": "369",
+        "titulo": "MIG/MAG",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Um arame contínuo é eletrodo e metal ao mesmo tempo: produz muito e a máquina controla o arco sozinha.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS D1.1",
+        "alturas": [
+            254,
+            207,
+            260,
+            169
+        ]
+    },
+    {
+        "num": "370",
+        "titulo": "Arco submerso",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O arco fica escondido debaixo de um pó: sem luz, sem respingo, muito metal por hora, só na posição plana ou horizontal.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS A5.17",
+        "alturas": [
+            253,
+            207,
+            198,
+            169
+        ]
+    },
+    {
+        "num": "371",
+        "titulo": "Arame tubular",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O fluxo vai dentro do arame: junta a proteção do eletrodo com a produção do MIG.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS A5.20",
+        "alturas": [
+            253,
+            231,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "372",
+        "titulo": "Soldagem por resistência",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Aperta, passa corrente alta por um instante e o contato entre as chapas derrete: é a solda da carroceria.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; Groover",
+        "alturas": [
+            253,
+            230,
+            272,
+            166
+        ]
+    },
+    {
+        "num": "373",
+        "titulo": "Aporte térmico",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Energia por milímetro de solda: pouca deixa a zona dura, muita deixa mole e com grão grosso.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; EN 1011-1 e EN 1011-2",
+        "alturas": [
+            253,
+            207,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "374",
+        "titulo": "Zona termicamente afetada",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O metal ao lado da solda não derreteu, mas foi tratado termicamente sem querer: quase sempre é ali que quebra.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia",
+        "alturas": [
+            250,
+            207,
+            260,
+            193
+        ]
+    },
+    {
+        "num": "375",
+        "titulo": "Carbono equivalente e pré-aquecimento",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Resume a liga em um número: quanto maior, mais fácil a zona ao lado da solda endurecer e trincar.",
+        "ref": "EN 1011-2; AWS D1.1",
+        "alturas": [
+            228,
+            207,
+            222,
+            169
+        ]
+    },
+    {
+        "num": "376",
+        "titulo": "Trincas a frio e a quente",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "A quente nasce na hora, no meio do cordão; a frio aparece horas depois, ao lado dele.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; EN 1011-2",
+        "alturas": [
+            167,
+            227,
+            242,
+            166
+        ]
+    },
+    {
+        "num": "377",
+        "titulo": "Descontinuidades em soldas",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Nem toda imperfeição reprova: o que decide é tipo, tamanho e lugar; trinca e falta de fusão quase sempre reprovam.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; AWS D1.1; ASME Seção",
+        "alturas": [
+            330,
+            330,
+            330,
+            330
+        ]
+    },
+    {
         "num": "378",
         "titulo": "Simbologia de soldagem",
         "tema": "Soldagem",
@@ -5121,6 +5289,34 @@ export const MAPAS = [
             251,
             231,
             226,
+            169
+        ]
+    },
+    {
+        "num": "379",
+        "titulo": "EPS, RQPS e qualificação",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "Primeiro se prova que a receita funciona, depois que o soldador sabe seguir a receita.",
+        "ref": "ASME Seção IX; ISO 15614-1; ISO 9606-1",
+        "alturas": [
+            250,
+            227,
+            263,
+            169
+        ]
+    },
+    {
+        "num": "380",
+        "titulo": "Tensões residuais e distorção",
+        "tema": "Soldagem",
+        "cor": "#b5371c",
+        "resumo": "O cordão quer encolher e a chapa não deixa: ou sobra tensão presa, ou a peça entorta.",
+        "ref": "Marques, Modenesi e Bracarense, Soldagem: Fundamentos e Tecnologia; Blodgett",
+        "alturas": [
+            296,
+            207,
+            239,
             169
         ]
     },
