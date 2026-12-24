@@ -18,7 +18,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css?v=6">
-    <link rel="stylesheet" href="assets/css/mapas.css?v=1">
+    <link rel="stylesheet" href="assets/css/mapas.css?v=2">
 </head>
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -56,7 +56,8 @@
             <p class="contagem" id="contagem" role="status"></p>
         </form>
 
-        <ul class="mapas-grid" id="lista"></ul>
+        <ul class="mapas-grid" id="lista" tabindex="-1" aria-label="Mapas"></ul>
+        <nav class="paginas" id="paginas" aria-label="Páginas da galeria" hidden></nav>
         <div class="projeto-vazio" id="vazio" hidden>
             <span>Nenhum mapa com esse filtro.</span>
             <button type="button" class="btn" id="limpar">Limpar filtros</button>
@@ -98,6 +99,6 @@
         <div class="visor-area" id="area" tabindex="0" aria-label="Mapa ampliado"></div>
     </dialog>
 
-    <script type="module" src="assets/js/mapas.js?v=24"></script>
+    <script type="module" src="assets/js/mapas.js?v=25"></script>
 </body>
 </html>

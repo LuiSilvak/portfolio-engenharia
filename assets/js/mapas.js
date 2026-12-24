@@ -1,4 +1,4 @@
-// Galeria de mapas: busca, filtro por tema e visor com dois modos de leitura.
+// Galeria de mapas: busca, filtro por tema, páginas e visor com dois modos de leitura.
 import { MAPAS } from './mapas-dados.js?v=24';
 import { iniciarMenu } from './comum.js?v=1';
 
@@ -29,7 +29,8 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     };
     const imagem = (m) => `assets/img/mapas/${m.num}.webp`;
 
-    let visiveis = MAPAS, atual = null, modo = 'folha', nivel = 1;
+    const POR_PAGINA = 24; // fecha linhas inteiras com 2, 3 ou 4 colunas
+    let visiveis = MAPAS, pagina = 1, atual = null, modo = 'folha', nivel = 1;
 
     // ---------- Lista e filtros ----------
     for (const t of [...new Set(MAPAS.map((m) => m.tema))]) tema.append(new Option(t, t));
@@ -53,9 +54,75 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     function filtrar() {
         const termos = simples(busca.value).split(/\s+/).filter(Boolean);
         visiveis = MAPAS.filter((m) => (!tema.value || m.tema === tema.value) && termos.every((t) => m.texto.includes(t)));
-        lista.replaceChildren(...visiveis.map(cartao));
         $('vazio').hidden = visiveis.length > 0;
-        $('contagem').textContent = `${visiveis.length} de ${MAPAS.length} mapas`;
+        mostrar(1);
+    }
+
+    // ---------- Páginas ----------
+    const total = () => Math.max(1, Math.ceil(visiveis.length / POR_PAGINA));
+
+    function endereco(n) {
+        const p = new URLSearchParams();
+        if (busca.value.trim()) p.set('busca', busca.value.trim());
+        if (tema.value) p.set('tema', tema.value);
+        if (n > 1) p.set('pagina', n);
+        return location.pathname + (String(p) && `?${p}`);
+    }
+
+    function mostrar(n) {
+        pagina = Math.min(total(), Math.max(1, n));
+        const i = (pagina - 1) * POR_PAGINA, folha = visiveis.slice(i, i + POR_PAGINA);
+        lista.replaceChildren(...folha.map(cartao));
+        $('contagem').textContent = folha.length ? `${i + 1} a ${i + folha.length} de ${visiveis.length} mapas` : '0 mapas';
+        numerar();
+    }
+
+    // Links de verdade: dá para abrir uma página em outra aba.
+    function numerar() {
+        const t = total(), nav = $('paginas');
+        const link = (n, texto, classe, nome) => {
+            const a = el(n < 1 || n > t ? 'span' : 'a', classe, texto);
+            if (a.tagName === 'A') { a.href = endereco(n); a.dataset.pagina = n; } else a.setAttribute('aria-hidden', 'true');
+            if (nome) a.setAttribute('aria-label', nome);
+            return a;
+        };
+        const itens = [link(pagina - 1, '←', 'pagina seta', 'Página anterior')];
+        let ultima = 0;
+        for (let n = 1; n <= t; n++) {
+            if (n !== 1 && n !== t && Math.abs(n - pagina) > 1) continue;
+            if (n - ultima > 1) itens.push(el('span', 'pagina-salto', '…'));
+            const a = link(n, String(n), n === 1 || n === t || n === pagina ? 'pagina' : 'pagina vizinha', `Página ${n}`);
+            if (n === pagina) a.setAttribute('aria-current', 'page');
+            itens.push(a);
+            ultima = n;
+        }
+        itens.push(link(pagina + 1, '→', 'pagina seta', 'Próxima página'));
+        nav.replaceChildren(...itens);
+        nav.hidden = t < 2;
+    }
+
+    function irPara(n) {
+        mostrar(n);
+        history.pushState(null, '', endereco(pagina));
+        $('filtros').scrollIntoView({ behavior: 'instant' });
+        lista.focus({ preventScroll: true });
+    }
+
+    function lerEndereco() {
+        const p = new URLSearchParams(location.search);
+        busca.value = p.get('busca') || '';
+        tema.value = p.get('tema') || '';
+        if (tema.selectedIndex < 0) tema.value = '';
+        filtrar();
+        mostrar(parseInt(p.get('pagina'), 10) || 1);
+    }
+
+    // Ao fechar o visor, a galeria fica na página do último mapa visto.
+    function voltarAoMapa() {
+        const i = visiveis.indexOf(atual);
+        if (i >= 0 && Math.floor(i / POR_PAGINA) + 1 !== pagina) mostrar(Math.floor(i / POR_PAGINA) + 1);
+        history.replaceState(null, '', endereco(pagina));
+        if (i >= 0) lista.children[i % POR_PAGINA].firstChild.focus();
     }
 
     // ---------- Visor ----------
@@ -153,17 +220,25 @@ document.getElementById('ano').textContent = new Date().getFullYear();
         zoom(e.deltaY < 0 ? 0.5 : -0.5);
     }, { passive: false });
 
-    busca.addEventListener('input', filtrar);
-    tema.addEventListener('change', filtrar);
+    const refiltrar = () => { filtrar(); history.replaceState(null, '', endereco(1)); };
+    busca.addEventListener('input', refiltrar);
+    tema.addEventListener('change', refiltrar);
+    $('paginas').addEventListener('click', (e) => {
+        const a = e.target.closest('a');
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        irPara(Number(a.dataset.pagina));
+    });
+    addEventListener('popstate', lerEndereco);
     $('filtros').addEventListener('submit', (e) => e.preventDefault());
-    $('limpar').addEventListener('click', () => { busca.value = ''; tema.value = ''; filtrar(); busca.focus(); });
+    $('limpar').addEventListener('click', () => { busca.value = ''; tema.value = ''; refiltrar(); busca.focus(); });
     $('fechar').addEventListener('click', () => visor.close());
     $('anterior').addEventListener('click', () => passar(-1));
     $('proximo').addEventListener('click', () => passar(1));
     $('mais').addEventListener('click', () => zoom(0.5));
     $('menos').addEventListener('click', () => zoom(-0.5));
     for (const b of visor.querySelectorAll('[data-modo]')) b.addEventListener('click', () => { modo = b.dataset.modo; nivel = 1; desenhar(); });
-    visor.addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
+    visor.addEventListener('close', voltarAoMapa);
     visor.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowRight' && nivel === 1) passar(1);
         if (e.key === 'ArrowLeft' && nivel === 1) passar(-1);
@@ -172,7 +247,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     });
     addEventListener('resize', ajustar);
 
-    filtrar();
+    lerEndereco();
     const pedido = MAPAS.find((m) => location.hash === `#mapa-${m.num}`);
     if (pedido) abrir(pedido);
 }
