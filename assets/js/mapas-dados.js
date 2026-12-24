@@ -6301,6 +6301,132 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "451",
+        "titulo": "Princípio de Pascal",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "A pressão empurra igual em todo lugar do líquido; área maior recebe força maior, mas anda menos.",
+        "ref": "Fialho, Automação Hidráulica; von Linsingen, Fundamentos de Sistemas Hidráulicos",
+        "alturas": [
+            254,
+            206,
+            269,
+            217
+        ]
+    },
+    {
+        "num": "452",
+        "titulo": "Simbologia ISO 1219",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "O símbolo mostra o que a peça faz, não como ela é por dentro; e sempre desenhado em repouso.",
+        "ref": "NBR ISO 1219-1; ISO 1219-2; ISO 5599",
+        "alturas": [
+            210,
+            207,
+            240,
+            167
+        ]
+    },
+    {
+        "num": "453",
+        "titulo": "Bombas hidráulicas",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "A de deslocamento fixo empurra o mesmo volume por volta; na variável ele é ajustável. A pressão só aparece se algo segurar o óleo.",
+        "ref": "Fialho, Automação Hidráulica; von Linsingen, Fundamentos de Sistemas Hidráulicos",
+        "alturas": [
+            312,
+            206,
+            302,
+            193
+        ]
+    },
+    {
+        "num": "454",
+        "titulo": "Cilindros e força de avanço",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Avança com a área cheia, forte e lento; recua com a área da haste descontada, fraco e rápido.",
+        "ref": "Fialho, Automação Hidráulica; NBR ISO 3320",
+        "alturas": [
+            270,
+            207,
+            267,
+            169
+        ]
+    },
+    {
+        "num": "455",
+        "titulo": "Motores hidráulicos",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Bomba ao contrário: entra óleo, sai giro; pequeno, forte e parte com carga. Se travar, o alívio limita a pressão, mas o óleo aquece.",
+        "ref": "Fialho, Automação Hidráulica; von Linsingen, Fundamentos de Sistemas Hidráulicos",
+        "alturas": [
+            294,
+            207,
+            302,
+            224
+        ]
+    },
+    {
+        "num": "456",
+        "titulo": "Válvulas direcionais",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Um carretel desliza e troca os caminhos do óleo: avança, recua ou para; o centro diz como fica parado.",
+        "ref": "Fialho, Automação Hidráulica; NBR ISO 1219-1",
+        "alturas": [
+            266,
+            206,
+            293,
+            193
+        ]
+    },
+    {
+        "num": "457",
+        "titulo": "Válvulas de pressão",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Todas são uma mola contra o óleo: uma limita, outra reduz, outra espera a vez, outra segura a carga.",
+        "ref": "Fialho, Automação Hidráulica",
+        "alturas": [
+            254,
+            256,
+            227,
+            189
+        ]
+    },
+    {
+        "num": "458",
+        "titulo": "Válvulas de vazão",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Apertar a passagem controla a velocidade; se a carga mudar, só a válvula compensada mantém o ritmo.",
+        "ref": "Fialho, Automação Hidráulica; von Linsingen, Fundamentos de Sistemas Hidráulicos",
+        "alturas": [
+            253,
+            207,
+            243,
+            213
+        ]
+    },
+    {
+        "num": "459",
+        "titulo": "Acumuladores",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Gás preso guarda energia como mola: entrega óleo rápido, engole pancada e segura pressão com a bomba parada.",
+        "ref": "Fialho, Automação Hidráulica; von Linsingen, Fundamentos de Sistemas Hidráulicos",
+        "alturas": [
+            227,
+            206,
+            273,
+            189
+        ]
+    },
+    {
         "num": "460",
         "titulo": "Circuito regenerativo",
         "tema": "Sistemas Hidráulicos e Pneumáticos",
@@ -6311,6 +6437,76 @@ export const MAPAS = [
             250,
             207,
             276,
+            193
+        ]
+    },
+    {
+        "num": "461",
+        "titulo": "Produção de ar comprimido",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Ar é de graça, comprimir não: só um décimo da energia chega à ponta, e vazamento é dinheiro indo embora.",
+        "ref": "Fialho, Automação Pneumática; NR-13",
+        "alturas": [
+            269,
+            207,
+            272,
+            169
+        ]
+    },
+    {
+        "num": "462",
+        "titulo": "Tratamento do ar e FRL",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Tirar água, tirar pó, acertar a pressão e pôr óleo só se a peça pedir: nesta ordem.",
+        "ref": "Fialho, Automação Pneumática; ISO 8573-1",
+        "alturas": [
+            211,
+            207,
+            245,
+            189
+        ]
+    },
+    {
+        "num": "463",
+        "titulo": "Circuitos pneumáticos sequenciais",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Escreva a ordem dos movimentos, desenhe no gráfico e só então ligue as válvulas.",
+        "ref": "Fialho, Automação Pneumática; Bonacorso e Noll, Automação Eletropneumática",
+        "alturas": [
+            282,
+            207,
+            247,
+            250
+        ]
+    },
+    {
+        "num": "464",
+        "titulo": "Eletropneumática",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "A lógica anda nos fios, a força anda no ar: um relé guarda a ordem e o solenoide troca a válvula.",
+        "ref": "Bonacorso e Noll, Automação Eletropneumática; NR-12",
+        "alturas": [
+            254,
+            207,
+            263,
+            193
+        ]
+    },
+    {
+        "num": "465",
+        "titulo": "Perdas e rendimento em circuitos",
+        "tema": "Sistemas Hidráulicos e Pneumáticos",
+        "cor": "#94222f",
+        "resumo": "Tudo que não vira movimento vira calor no óleo: tubo certo e bomba certa valem mais que trocador grande.",
+        "ref": "von Linsingen, Fundamentos de Sistemas Hidráulicos; Fialho, Automação Hidráulica",
+        "alturas": [
+            294,
+            207,
+            259,
             193
         ]
     },
