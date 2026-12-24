@@ -5531,6 +5531,62 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "396",
+        "titulo": "Materiais de tubulação",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Temperatura, fluido e custo decidem o material; o aço-carbono é o padrão até que algo o impeça.",
+        "ref": "Telles, Tubulações Industriais. Limites usuais; confirme na ASME B31.3",
+        "alturas": [
+            294,
+            257,
+            272,
+            217
+        ]
+    },
+    {
+        "num": "397",
+        "titulo": "Espessura de parede de tubos",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "A parede precisa resistir à pressão e ainda sobrar metal para a corrosão e para a tolerância de fabricação.",
+        "ref": "ASME B31.3; Telles, Tubulações Industriais",
+        "alturas": [
+            308,
+            257,
+            289,
+            189
+        ]
+    },
+    {
+        "num": "398",
+        "titulo": "Schedule e diâmetro nominal",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "O número nominal não é a medida real; o diâmetro externo é fixo e o Schedule muda só a parede.",
+        "ref": "ASME B36.10M; Telles, Tubulações Industriais",
+        "alturas": [
+            294,
+            253,
+            222,
+            193
+        ]
+    },
+    {
+        "num": "399",
+        "titulo": "Flanges e classes de pressão",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "A classe não é a pressão: é uma família cuja pressão admissível cai quando a temperatura sobe.",
+        "ref": "ASME B16.5; Telles, Tubulações Industriais",
+        "alturas": [
+            294,
+            231,
+            214,
+            193
+        ]
+    },
+    {
         "num": "400",
         "titulo": "Válvulas de bloqueio",
         "tema": "Tubulações e Vasos de Pressão",
@@ -5542,6 +5598,216 @@ export const MAPAS = [
             253,
             234,
             217
+        ]
+    },
+    {
+        "num": "401",
+        "titulo": "Válvulas de controle",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "É a restrição variável da linha: o controlador manda, o atuador move o obturador e a vazão muda.",
+        "ref": "IEC 60534; Telles, Tubulações Industriais",
+        "alturas": [
+            290,
+            253,
+            207,
+            189
+        ]
+    },
+    {
+        "num": "402",
+        "titulo": "Válvulas de segurança",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Última barreira contra sobrepressão: abre sozinha na pressão de ajuste e fecha quando a pressão cai.",
+        "ref": "API 520 e 526; ASME VIII Div. 1; NR-13",
+        "alturas": [
+            294,
+            257,
+            269,
+            189
+        ]
+    },
+    {
+        "num": "403",
+        "titulo": "Flexibilidade e dilatação térmica",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Tubo quente cresce; se estiver preso, a força é enorme. Curvas e liras deixam a linha se deformar.",
+        "ref": "ASME B31.3; Telles, Tubulações Industriais",
+        "alturas": [
+            312,
+            253,
+            289,
+            217
+        ]
+    },
+    {
+        "num": "404",
+        "titulo": "Suportes de tubulação",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Seguram o peso sem impedir a dilatação onde ela é necessária; o vão é limitado por tensão e flecha.",
+        "ref": "Telles, Tubulações Industriais",
+        "alturas": [
+            312,
+            282,
+            273,
+            213
+        ]
+    },
+    {
+        "num": "405",
+        "titulo": "Isométrico de tubulação",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Uma linha em três direções, sem escala, com todas as cotas e peças: é o desenho que a oficina usa para fabricar.",
+        "ref": "Telles, Tubulações Industriais",
+        "alturas": [
+            267,
+            231,
+            247,
+            193
+        ]
+    },
+    {
+        "num": "406",
+        "titulo": "Fluxograma P&ID",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Mostra tudo que existe no processo: equipamentos, linhas, válvulas e malhas de controle, cada um com seu código.",
+        "ref": "ISA 5.1",
+        "alturas": [
+            285,
+            257,
+            214,
+            213
+        ]
+    },
+    {
+        "num": "407",
+        "titulo": "Partes de um vaso de pressão",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Casco e tampos seguram a pressão; bocais ligam as linhas; o suporte leva o peso ao chão.",
+        "ref": "Telles, Vasos de Pressão",
+        "alturas": [
+            253,
+            227,
+            230,
+            189
+        ]
+    },
+    {
+        "num": "408",
+        "titulo": "Espessura de casco cilíndrico",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "A pressão tenta abrir o cilindro ao longo do comprimento; por isso a solda longitudinal comanda a espessura.",
+        "ref": "ASME VIII Div. 1, UG-27; Telles, Vasos de Pressão",
+        "alturas": [
+            294,
+            231,
+            265,
+            189
+        ]
+    },
+    {
+        "num": "409",
+        "titulo": "Tampos e bocais",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Quanto mais perto da esfera, mais fino o tampo pode ser; e todo furo precisa devolver o metal que tirou.",
+        "ref": "ASME VIII Div. 1, UG-32 e UG-37; Telles, Vasos de Pressão",
+        "alturas": [
+            294,
+            253,
+            240,
+            213
+        ]
+    },
+    {
+        "num": "410",
+        "titulo": "Teste hidrostático",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Enche-se de água e pressuriza-se acima do projeto para provar a resistência; com água, a energia guardada é pequena.",
+        "ref": "ASME VIII Div. 1, UG-99; ASME B31.3",
+        "alturas": [
+            286,
+            207,
+            222,
+            213
+        ]
+    },
+    {
+        "num": "411",
+        "titulo": "NR-13",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Norma brasileira obrigatória para caldeiras, vasos, tubulações e tanques: classifica o risco e fixa prazos de inspeção.",
+        "ref": "NR-13 (Portarias MTP 1.846/2022 e 4.219/2022); confira o texto vigente",
+        "alturas": [
+            317,
+            253,
+            214,
+            217
+        ]
+    },
+    {
+        "num": "412",
+        "titulo": "Tanques de armazenamento",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "O líquido empurra mais no fundo, por isso os anéis de baixo são mais grossos; o teto depende do quanto o produto evapora.",
+        "ref": "API 650",
+        "alturas": [
+            294,
+            207,
+            246,
+            169
+        ]
+    },
+    {
+        "num": "413",
+        "titulo": "Purgadores",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Deixam sair condensado e ar, mas seguram o vapor vivo; cada tipo usa um princípio diferente.",
+        "ref": "Telles, Tubulações Industriais",
+        "alturas": [
+            310,
+            231,
+            267,
+            193
+        ]
+    },
+    {
+        "num": "414",
+        "titulo": "Trocadores e norma TEMA",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Três letras descrevem o trocador casco e tubo: cabeçote de entrada, casco e cabeçote de retorno.",
+        "ref": "TEMA; Kern, Processos de Transmissão de Calor",
+        "alturas": [
+            326,
+            256,
+            202,
+            213
+        ]
+    },
+    {
+        "num": "415",
+        "titulo": "Integridade de equipamentos",
+        "tema": "Tubulações e Vasos de Pressão",
+        "cor": "#3a4c94",
+        "resumo": "Medir a espessura ao longo do tempo dá a taxa de corrosão; com ela se prevê a vida e se marca a próxima inspeção.",
+        "ref": "API 510, 570 e 579; NR-13",
+        "alturas": [
+            294,
+            207,
+            283,
+            193
         ]
     },
     {
