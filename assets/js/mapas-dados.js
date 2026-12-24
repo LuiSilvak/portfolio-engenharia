@@ -6091,6 +6091,174 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "436",
+        "titulo": "Pilha de corrosão",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Corroer é uma pilha: um ponto do metal perde elétrons e some, outro os entrega à água e fica inteiro.",
+        "ref": "Gentil, Corrosão",
+        "alturas": [
+            290,
+            207,
+            226,
+            140
+        ]
+    },
+    {
+        "num": "437",
+        "titulo": "Potencial e série galvânica",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Cada metal tem uma vontade de se dissolver; ligados na mesma água, o mais ativo se sacrifica pelo outro.",
+        "ref": "Gentil, Corrosão; Callister, Ciência e Engenharia de Materiais",
+        "alturas": [
+            227,
+            207,
+            262,
+            213
+        ]
+    },
+    {
+        "num": "438",
+        "titulo": "Diagrama de Pourbaix",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Um mapa de potencial e pH: mostra onde o ferro fica inteiro, onde some e onde se cobre de óxido.",
+        "ref": "Gentil, Corrosão; Pourbaix, Atlas of Electrochemical Equilibria",
+        "alturas": [
+            128,
+            231,
+            240,
+            193
+        ]
+    },
+    {
+        "num": "439",
+        "titulo": "Corrosão galvânica",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Dois metais juntos na água: o mais ativo paga a conta, e paga mais caro se for o menor dos dois.",
+        "ref": "Gentil, Corrosão (relação válida com oxigênio limitando)",
+        "alturas": [
+            210,
+            207,
+            206,
+            217
+        ]
+    },
+    {
+        "num": "440",
+        "titulo": "Corrosão por pites e frestas",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "O cloreto rompe a película em um ponto; lá dentro fica ácido e o furo cresce sozinho, quase sem perder massa.",
+        "ref": "Gentil, Corrosão; ASTM G48",
+        "alturas": [
+            227,
+            207,
+            240,
+            193
+        ]
+    },
+    {
+        "num": "441",
+        "titulo": "Corrosão sob tensão",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Metal certo, meio errado e tração ao mesmo tempo: trinca ramificada, sem aviso e sem desgaste visível.",
+        "ref": "Gentil, Corrosão; Anderson, Fracture Mechanics",
+        "alturas": [
+            210,
+            206,
+            212,
+            189
+        ]
+    },
+    {
+        "num": "442",
+        "titulo": "Dano por hidrogênio",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "O hidrogênio é tão pequeno que entra no aço; lá dentro, junta-se, faz pressão ou deixa o metal frágil.",
+        "ref": "Gentil, Corrosão; NACE MR0175/ISO 15156; API RP 941",
+        "alturas": [
+            251,
+            207,
+            302,
+            217
+        ]
+    },
+    {
+        "num": "443",
+        "titulo": "Proteção catódica",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Obriga a peça inteira a ser cátodo: ou se dá um metal para corroer no lugar, ou se injeta corrente.",
+        "ref": "Gentil, Corrosão; Dutra e Nunes, Proteção Catódica; NBR ISO 15589-1",
+        "alturas": [
+            294,
+            207,
+            267,
+            213
+        ]
+    },
+    {
+        "num": "444",
+        "titulo": "Taxa de corrosão",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Quantos milímetros por ano o metal perde: é o número que vira sobre-espessura e prazo de troca.",
+        "ref": "Gentil, Corrosão; ASTM G1; API 570",
+        "alturas": [
+            294,
+            207,
+            227,
+            166
+        ]
+    },
+    {
+        "num": "445",
+        "titulo": "Revestimentos anticorrosivos",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Tinta e zinco separam o aço da água; a maior parte das falhas começa na limpeza malfeita.",
+        "ref": "Gentil, Corrosão; NBR ISO 12944; NBR 6323",
+        "alturas": [
+            253,
+            207,
+            302,
+            169
+        ]
+    },
+    {
+        "num": "446",
+        "titulo": "Fator de intensidade de tensão",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Na ponta da trinca a tensão tende ao infinito; K diz com que força, juntando carga, tamanho e forma.",
+        "ref": "Anderson, Fracture Mechanics; Tada, Paris e Irwin",
+        "alturas": [
+            270,
+            231,
+            278,
+            189
+        ]
+    },
+    {
+        "num": "447",
+        "titulo": "Tenacidade à fratura",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Mede quanto uma trinca aguenta antes de correr; aço mais forte costuma aguentar trinca menor.",
+        "ref": "Callister, Ciência e Engenharia de Materiais; ASTM E399",
+        "alturas": [
+            253,
+            253,
+            307,
+            143
+        ]
+    },
+    {
         "num": "448",
         "titulo": "Propagação de trinca e lei de Paris",
         "tema": "Corrosão e Mecânica da Fratura",
@@ -6102,6 +6270,34 @@ export const MAPAS = [
             207,
             238,
             166
+        ]
+    },
+    {
+        "num": "449",
+        "titulo": "Modos de falha e fractografia",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "A superfície quebrada conta a história: não junte as metades, não limpe antes de fotografar.",
+        "ref": "ASM Handbook v. 12, Fractography; Callister, Ciência e Engenharia de Materiais",
+        "alturas": [
+            211,
+            206,
+            294,
+            193
+        ]
+    },
+    {
+        "num": "450",
+        "titulo": "Fluência e Larson-Miller",
+        "tema": "Corrosão e Mecânica da Fratura",
+        "cor": "#96411b",
+        "resumo": "Quente e carregado, o metal estica devagar para sempre; vinte graus a mais podem levar três quartos da vida.",
+        "ref": "Callister, Ciência e Engenharia de Materiais; API 579-1/ASME FFS-1",
+        "alturas": [
+            254,
+            231,
+            263,
+            169
         ]
     },
     {
