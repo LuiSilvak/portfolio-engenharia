@@ -6791,6 +6791,132 @@ export const MAPAS = [
         ]
     },
     {
+        "num": "486",
+        "titulo": "Metodologia de projeto",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Entenda antes de desenhar: mudar no papel custa um, no protótipo dez, na fábrica cem.",
+        "ref": "Pahl, Beitz, Feldhusen e Grote, Projeto na Engenharia; Back et al., Projeto Integrado de Produtos",
+        "alturas": [
+            227,
+            207,
+            278,
+            165
+        ]
+    },
+    {
+        "num": "487",
+        "titulo": "Método dos elementos finitos",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Corta a peça em pedacinhos simples, monta um sistema de equações e soma as respostas.",
+        "ref": "Alves Filho, Elementos Finitos: A Base da Tecnologia CAE; Logan",
+        "alturas": [
+            212,
+            206,
+            282,
+            143
+        ]
+    },
+    {
+        "num": "488",
+        "titulo": "Malha e convergência",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Refine e refaça: se a resposta quase não muda, a malha basta; se não para de subir, há um canto falso.",
+        "ref": "Roache, Verification and Validation in Computational Science; Alves Filho",
+        "alturas": [
+            182,
+            207,
+            254,
+            165
+        ]
+    },
+    {
+        "num": "489",
+        "titulo": "Dinâmica dos fluidos computacional",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Enche o espaço de caixinhas e faz a conta de quanto entra e sai de cada uma, até fechar.",
+        "ref": "Versteeg e Malalasekera, An Introduction to CFD; Maliska",
+        "alturas": [
+            254,
+            207,
+            252,
+            165
+        ]
+    },
+    {
+        "num": "490",
+        "titulo": "Raízes de equações",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Não dá para isolar o x? Chute, corrija e repita até parar de mudar.",
+        "ref": "Chapra e Canale, Métodos Numéricos para Engenharia",
+        "alturas": [
+            208,
+            207,
+            259,
+            190
+        ]
+    },
+    {
+        "num": "491",
+        "titulo": "Integração numérica",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Área debaixo de pontos medidos: some trapézios ou, melhor ainda, arcos de parábola.",
+        "ref": "Chapra e Canale, Métodos Numéricos para Engenharia",
+        "alturas": [
+            166,
+            230,
+            245,
+            169
+        ]
+    },
+    {
+        "num": "492",
+        "titulo": "Regressão e ajuste de curvas",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "A melhor reta é a que deixa a menor soma de erros ao quadrado; e o gráfico manda mais que o R².",
+        "ref": "Chapra e Canale, Métodos Numéricos para Engenharia",
+        "alturas": [
+            210,
+            207,
+            259,
+            169
+        ]
+    },
+    {
+        "num": "493",
+        "titulo": "Estatística básica para engenharia",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "A média diz onde está, o desvio diz o quanto se espalha; sem os dois, o número não serve para decidir.",
+        "ref": "Montgomery e Runger, Estatística Aplicada e Probabilidade para Engenheiros",
+        "alturas": [
+            250,
+            206,
+            243,
+            143
+        ]
+    },
+    {
+        "num": "494",
+        "titulo": "Controle estatístico do processo",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Todo processo varia; a carta separa o normal do anormal e avisa antes da peça sair fora.",
+        "ref": "Montgomery, Introdução ao Controle Estatístico da Qualidade",
+        "alturas": [
+            182,
+            207,
+            246,
+            140
+        ]
+    },
+    {
         "num": "495",
         "titulo": "Capabilidade Cp e Cpk",
         "tema": "Projeto, Cálculo Numérico e Gestão",
@@ -6802,6 +6928,76 @@ export const MAPAS = [
             207,
             298,
             143
+        ]
+    },
+    {
+        "num": "496",
+        "titulo": "Projeto de experimentos",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Mudar uma coisa de cada vez esconde as combinações; mude várias juntas, com plano, e gaste menos ensaio.",
+        "ref": "Montgomery, Design and Analysis of Experiments; Barros Neto, Scarminio e Bruns",
+        "alturas": [
+            227,
+            227,
+            303,
+            169
+        ]
+    },
+    {
+        "num": "497",
+        "titulo": "Produção enxuta",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Faça só o que o cliente pede, no ritmo dele, e tire do caminho tudo que não agrega.",
+        "ref": "Womack e Jones, A Mentalidade Enxuta; Rother e Shook, Aprendendo a Enxergar",
+        "alturas": [
+            250,
+            207,
+            298,
+            193
+        ]
+    },
+    {
+        "num": "498",
+        "titulo": "Payback, VPL e TIR",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Dinheiro de amanhã vale menos que o de hoje: traga tudo para o presente e veja se sobra.",
+        "ref": "Casarotto e Kopittke, Análise de Investimentos; Blank e Tarquin",
+        "alturas": [
+            207,
+            207,
+            247,
+            189
+        ]
+    },
+    {
+        "num": "499",
+        "titulo": "Segurança em máquinas e NR-12",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "Primeiro elimine o perigo, depois cubra, por último avise: luva e placa são o fim da fila.",
+        "ref": "NR-12 e Anexo I; NBR ISO 12100; NBR ISO 13849-1; NBR 14153; ISO 13855",
+        "alturas": [
+            302,
+            207,
+            247,
+            270
+        ]
+    },
+    {
+        "num": "500",
+        "titulo": "Gestão de projetos e caminho crítico",
+        "tema": "Projeto, Cálculo Numérico e Gestão",
+        "cor": "#3f4a57",
+        "resumo": "A corrente mais longa de tarefas manda no prazo: atrasar uma delas atrasa tudo; nas outras, há folga.",
+        "ref": "PMI, Guia PMBOK; Vargas, Gerenciamento de Projetos",
+        "alturas": [
+            243,
+            207,
+            246,
+            165
         ]
     }
 ];
